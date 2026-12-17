@@ -14,7 +14,7 @@ function run(mode, existing) {
   const cwd = mkdtempSync(join(tmpdir(), "agente-"));
   mkdirSync(join(cwd, "site"));
   if (existing) writeFileSync(join(cwd, "site/briefing.json"), existing);
-  const r = spawnSync(process.execPath, ["--import", mock, agent], { cwd, encoding: "utf8", env: { ...process.env, MOCK_MODE: mode, ANTHROPIC_API_KEY: "sk-test-not-real" } });
+  const r = spawnSync(process.execPath, ["--import", mock, agent], { cwd, encoding: "utf8", env: { ...process.env, MOCK_MODE: mode } });
   const out = join(cwd, "site/briefing.json");
   return { r, out, text: existsSync(out) ? readFileSync(out, "utf8") : null, done: () => rmSync(cwd, { recursive: true, force: true }) };
 }
@@ -36,14 +36,6 @@ test("a failing topic exits non-zero and leaves the previous briefing untouched"
   try {
     assert.notEqual(r.status, 0);
     assert.match(r.stderr, /mundo/);
-    assert.equal(text, '{"old":true}\n');
-  } finally { done(); }
-});
-
-test("Claude citing nonexistent ids fails the run without writing", () => {
-  const { r, text, done } = run("bad-sources", '{"old":true}\n');
-  try {
-    assert.notEqual(r.status, 0);
     assert.equal(text, '{"old":true}\n');
   } finally { done(); }
 });

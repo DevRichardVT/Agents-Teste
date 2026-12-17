@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { parseRss, pickArticles, keepCited, cleanTopic, cleanLead } from "../agente.mjs";
+import { parseRss, pickArticles, digest } from "../agente.mjs";
 
 const item = (title, date, source = "Agência Brasil", link = "https://news.google.com/x") =>
   `<item><title>${title}</title><link>${link}</link><pubDate>${date}</pubDate><source url="https://s.example">${source}</source></item>`;
@@ -25,32 +25,28 @@ test("pickArticles interleaves, dedupes by title, caps and sorts newest first wi
   assert.deepEqual(out.map((o) => [o.id, o.title]), [["a1", "Z"], ["a2", "X"], ["a3", "Y"]]);
 });
 
-const articles = [{ id: "a1" }, { id: "a2" }];
+const art = (n, source, day, title) => ({ id: `a${n}`, title, source, url: "https://x.test", publishedAt: `2026-12-${day}T15:00:00.000Z` });
+const t1 = [
+  art(1, "Folha", 15, "Governo anuncia pacote fiscal novo"), art(2, "G1", 14, "Pacote fiscal anunciado pelo governo"),
+  art(3, "UOL", 10, "Governo apresenta pacote fiscal"), art(4, "G1", 12, "Chuvas fortes atingem cidades do Sul"),
+  art(5, "Folha", 13, "Chuvas fortes alagam cidades"), art(6, "Folha", 11, "Dólar fecha em queda"),
+  art(7, "UOL", "09", "Selic mantida pelo Copom"), art(8, "G1", "08", "Vacina nova aprovada pela Anvisa"),
+  art(9, "Folha", "07", "Bolsa sobe com exterior"), art(10, "G1", "06", "Petróleo fecha estável"),
+];
 
-test("keepCited drops unknown ids and items left without sources", () => {
-  assert.deepEqual(keepCited([{ text: "p1", sources: ["a1", "a9", "a1"] }, { text: "p2", sources: ["a7"] }], articles),
-    [{ text: "p1", sources: ["a1"] }]);
+test("digest ranks repeated stories, sources them, and keeps key-point articles out of the timeline", () => {
+  const { topics: [t], lead } = digest([{ id: "t1", name: "T1", articles: t1 }]);
+  assert.deepEqual(t.keyPoints.map((k) => k.sources), [["a1", "a2", "a3"], ["a5", "a4"], ["a6"], ["a7"]]);
+  assert.equal(t.headline, "Governo anuncia pacote fiscal novo");
+  assert.equal(t.summary, "10 notícias de 3 veículos entre 6 e 15 de dezembro.");
+  assert.deepEqual(t.timeline.map((x) => [x.date, ...x.sources]), [["2026-12-06", "a10"], ["2026-12-07", "a9"], ["2026-12-08", "a8"]]);
+  assert.deepEqual(lead, { topicId: "t1", title: t.headline, text: "Notícia repetida por 3 veículos nos últimos 14 dias.", sources: ["a1", "a2", "a3"] });
 });
 
-test("cleanTopic filters timeline to the window, sorts it, and fails when nothing is cited", () => {
-  const s = {
-    headline: "h", summary: "s",
-    keyPoints: [{ text: "k", sources: ["a2"] }],
-    timeline: [
-      { date: "2026-12-10", text: "b", sources: ["a1"] },
-      { date: "2026-12-05", text: "a", sources: ["a2"] },
-      { date: "2026-11-01", text: "fora", sources: ["a1"] },
-      { date: "2026-12-06", text: "sem fonte", sources: ["a5"] },
-    ],
-  };
-  assert.deepEqual(cleanTopic(s, articles, "2026-12-03", "2026-12-17").timeline.map((t) => t.text), ["a", "b"]);
-  assert.throws(() => cleanTopic({ ...s, keyPoints: [{ text: "k", sources: ["a9"] }] }, articles, "2026-12-03", "2026-12-17"));
-});
-
-test("cleanLead validates sources against the chosen topic only", () => {
-  const topics = [{ id: "mundo", articles }, { id: "saude-sociedade", articles: [{ id: "a5" }] }];
-  assert.deepEqual(cleanLead({ topicId: "mundo", title: "t", text: "x", sources: ["a2", "a5"] }, topics),
-    { topicId: "mundo", title: "t", text: "x", sources: ["a2"] });
-  assert.throws(() => cleanLead({ topicId: "mundo", title: "t", text: "x", sources: ["a5"] }, topics));
-  assert.throws(() => cleanLead({ topicId: "nada", title: "t", text: "x", sources: ["a1"] }, topics));
+test("digest reuses key-point articles to reach 3 timeline days, and picks the lead across topics (singular outlet)", () => {
+  const { topics, lead } = digest([{ id: "t2", name: "T2", articles: [t1[5]] }, { id: "t3", name: "T3", articles: t1.slice(0, 3) }]);
+  assert.equal(topics[0].summary, "1 notícia de 1 veículo em 11 de dezembro.");
+  assert.deepEqual(topics[1].timeline.map((x) => x.sources[0]), ["a3", "a2", "a1"]);
+  assert.equal(lead.topicId, "t3");
+  assert.equal(digest([{ id: "t2", name: "T2", articles: [t1[5]] }]).lead.text, "Notícia repetida por 1 veículo nos últimos 14 dias.");
 });

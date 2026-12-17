@@ -178,7 +178,7 @@ function render(data, sample) {
   // masthead
   $("#janela").textContent = rangeText(ymd(data.windowStart), ymd(data.windowEnd));
   const when = generatedText(data.generatedAt);
-  $("#nota").textContent = `gerado por IA a partir de ${total} ${total === 1 ? "fonte" : "fontes"}` + (when ? ` · atualizado em ${when}` : "");
+  $("#nota").textContent = `montado automaticamente a partir de ${total} ${total === 1 ? "fonte" : "fontes"}` + (when ? ` · atualizado em ${when}` : "");
   $("#exemplo").hidden = !sample;
 
   // lead
@@ -220,7 +220,6 @@ function render(data, sample) {
   wrap.querySelectorAll(".topic-panel").forEach((p, i) => register(p, topics[i].style));
 
   // footer
-  if (data.model) $("#aviso").textContent = `Os resumos desta página são gerados por IA (modelo ${str(data.model)}) a partir das manchetes das fontes listadas em cada tema e podem conter erros. Antes de repassar uma informação, confira a notícia original.`;
   const outlets = [...new Set(topics.flatMap((t) => t.articles.map((a) => str(a.source)).filter(Boolean)))];
   $("#veiculos").textContent = outlets.length ? `Veículos consultados: ${outlets.join(" · ")}.` : "";
 

@@ -8,11 +8,11 @@ web
 
 ## Stack
 
-Existing: Node 22 script (`agente.mjs`, no dependencies) run by GitHub Actions (`.github/workflows/agente.yml`, daily cron 11:00 UTC = 08:00 Brasília, plus manual dispatch). The workflow commits its output back to the repo.
+Existing: Node 22 script (`agente.mjs`, no dependencies, no API key) run by GitHub Actions (`.github/workflows/agente.yml`, daily cron 11:00 UTC = 08:00 Brasília, plus manual dispatch). The workflow commits its output back to the repo.
 
 Decided for the next version:
 - Output becomes a static HTML page published on **GitHub Pages** by the same workflow.
-- Summaries are written by the **Claude API (Anthropic)**, key stored as the repository secret `ANTHROPIC_API_KEY`.
+- Summaries are a **rule-based digest** built from the Google News RSS items (most-repeated stories first; no LLM, no API key). AI summaries were dropped: no API key.
 - News source today is Google News RSS (pt-BR, region BR). Keeping or adding sources is open.
 
 ## Users
@@ -21,9 +21,9 @@ A team that reads the briefing **daily**, in Portuguese (pt-BR). They open one p
 
 ## Product Purpose
 
-An automated news agent that, every day, gathers the news of the **last 14 days** for **several configured topics**, asks Claude to summarise and organise them, and publishes a visual, readable briefing page. Success: a team member understands the state of each topic in a few minutes and can still reach the original article behind any claim.
+An automated news agent that, every day, gathers the news of the **last 14 days** for **several configured topics**, ranks them by how many outlets repeat each story with fixed rules, and publishes a visual, readable briefing page. Success: a team member understands the state of each topic in a few minutes and can still reach the original article behind any claim.
 
-Today it only lists 10 raw headline links for one topic in `ultimas.md`; this version replaces that with an AI-written, per-topic summary.
+Today it only lists 10 raw headline links for one topic in `ultimas.md`; this version replaces that with a rule-based, per-topic digest.
 
 ## Positioning
 
@@ -45,8 +45,8 @@ Not a feed reader: it is a rolling two-week digest. Each run re-reads a 14-day w
   Search scope defaults to Brazilian Portuguese news (pt-BR, region BR); search terms derive from the topic names.
 - Time window: last 14 days, re-generated daily.
 - Each summary point must cite and link the original article (Google News links today). No claims without a source.
-- AI summaries can be wrong; the page should make clear the text is AI-generated from the linked sources.
-- API cost and rate limits matter: one run per day, bounded number of articles per topic.
+- The digest only reuses headlines, outlets and dates from the linked sources; the page should make clear it is assembled automatically and that the original article should be checked.
+- Google News rate limits matter: one run per day, sequential requests with retries, bounded number of articles per topic.
 - Open decisions: whether to keep `ultimas.md` alongside the page; how many articles per topic; whether older days are archived or only the latest page is kept; how the team is notified.
 
 ## Brand Commitments
@@ -65,7 +65,7 @@ Name in the repo: "agente" (repo `Agents-Teste`). No logo, palette or identity y
 2. Two-week context over today's noise: show how a topic evolved, not just the latest headline.
 3. Skimmable first: a reader gets each topic's gist before reading details.
 4. Fail safe: a bad run leaves yesterday's page up, never a blank one.
-5. Honest about AI: summaries are labelled as generated and never add facts that are not in the sources.
+5. Honest about automation: the digest is labelled as automatically assembled and never adds facts that are not in the sources.
 
 ## Accessibility & Inclusion
 

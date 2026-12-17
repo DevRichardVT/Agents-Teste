@@ -5,8 +5,5 @@
   "scripts": {
     "start": "node agente.mjs",
     "test": "node --test"
-  },
-  "dependencies": {
-    "@anthropic-ai/sdk": "^1.22.0"
   }
 }

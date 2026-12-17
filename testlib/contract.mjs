@@ -7,7 +7,6 @@ export function checkBriefing(b) {
   const errs = [], bad = (m) => errs.push(m);
   if (!isDate(b.windowStart) || !isDate(b.windowEnd)) bad("windowStart/windowEnd");
   if (isNaN(new Date(b.generatedAt))) bad("generatedAt");
-  if (!nonEmpty(b.model)) bad("model");
   if (!Array.isArray(b.topics) || !b.topics.length) return [...errs, "topics"];
   const cites = (where, ids, art) => {
     if (!Array.isArray(ids) || !ids.length) bad(`${where}: sources vazio`);

@@ -1,6 +1,6 @@
 ---
 name: Resumo
-description: Resumo diário, gerado por IA, das notícias dos últimos 14 dias, lido numa parede de azulejos de Athos Bulcão.
+description: Resumo diário, montado automaticamente, das notícias dos últimos 14 dias, lido numa parede de azulejos de Athos Bulcão.
 colors:
   athos-blue: "#1f4e9c"
   ink: "#111111"

@@ -29,8 +29,6 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: node agente.mjs
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - run: |
           git config user.name "agente"
           git config user.email "agente@users.noreply.github.com"
