@@ -1,0 +1,671 @@
+{
+  "generatedAt": "2026-12-17T11:04:12.000Z",
+  "windowStart": "2026-12-03",
+  "windowEnd": "2026-12-17",
+  "model": "claude-opus-5-5",
+  "lead": {
+    "topicId": "mundo",
+    "title": "[EXEMPLO] G20 termina sem acordo e Brasil rejeita declaração do anfitrião",
+    "text": "A cúpula do G20 terminou sem declaração assinada por todos os membros, e o Brasil rejeitou o texto divulgado pelo país anfitrião. O impasse girou em torno de tarifas comerciais e conflitos armados.",
+    "sources": [
+      "a3",
+      "a5"
+    ]
+  },
+  "topics": [
+    {
+      "id": "economia-politica",
+      "name": "Economia e política",
+      "headline": "[EXEMPLO] Pacote de ajuste fiscal avança no Congresso enquanto projeções de crescimento para 2027 são revisadas para baixo",
+      "summary": "O governo apresentou um pacote de ajuste fiscal que combina corte de despesas e um novo fundo de investimentos. A proposta passou na comissão especial da Câmara e deve ir a plenário antes do recesso.\n\nNo mesmo período, instituições revisaram para baixo a projeção de crescimento de 2027, e o mercado elevou a estimativa de inflação para o fim deste ano.",
+      "keyPoints": [
+        {
+          "text": "Pacote fiscal prevê corte de despesas obrigatórias e cria fundo para investimentos em infraestrutura com parte da economia obtida.",
+          "sources": [
+            "a12",
+            "a9"
+          ]
+        },
+        {
+          "text": "Comissão especial da Câmara aprovou o texto-base do pacote por 24 votos a 11; votação em plenário está prevista para a próxima semana.",
+          "sources": [
+            "a3"
+          ]
+        },
+        {
+          "text": "Banco central reduziu de 1,4% para 0,7% a previsão de crescimento do PIB em 2027, citando juros altos e demanda externa fraca.",
+          "sources": [
+            "a2",
+            "a5"
+          ]
+        },
+        {
+          "text": "Boletim de mercado elevou pela terceira semana seguida a projeção de inflação de 2026, agora em 5,2%.",
+          "sources": [
+            "a4",
+            "a8"
+          ]
+        },
+        {
+          "text": "Senado aprovou projeto que cria política nacional de economia circular; texto segue para sanção.",
+          "sources": [
+            "a6"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "text": "Governo apresenta pacote de ajuste fiscal com corte de despesas",
+          "sources": [
+            "a12"
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Economistas detalham impacto do pacote nas contas de 2027",
+          "sources": [
+            "a9"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Mercado eleva projeção de inflação pela terceira semana",
+          "sources": [
+            "a4"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "text": "Comissão especial aprova texto-base do pacote fiscal",
+          "sources": [
+            "a3"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Banco central corta previsão de crescimento de 2027 para 0,7%",
+          "sources": [
+            "a2"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "a1",
+          "title": "Banco central reduz para 0,7% previsão de crescimento do PIB em 2027",
+          "source": "Folha Exemplo",
+          "url": "https://example.com/economia-politica/noticia-1",
+          "publishedAt": "2026-12-17T14:00:00.000Z"
+        },
+        {
+          "id": "a2",
+          "title": "Pacote fiscal: comissão especial aprova texto-base por 24 a 11",
+          "source": "Portal Fictício",
+          "url": "https://example.com/economia-politica/noticia-2",
+          "publishedAt": "2026-12-16T09:00:00.000Z"
+        },
+        {
+          "id": "a3",
+          "title": "Plenário da Câmara deve votar ajuste fiscal antes do recesso, diz relator",
+          "source": "Gazeta Teste",
+          "url": "https://example.com/economia-politica/noticia-3",
+          "publishedAt": "2026-12-15T18:00:00.000Z"
+        },
+        {
+          "id": "a4",
+          "title": "Mercado eleva previsão da inflação para 5,2% em 2026",
+          "source": "Rádio Amostra",
+          "url": "https://example.com/economia-politica/noticia-4",
+          "publishedAt": "2026-12-14T11:00:00.000Z"
+        },
+        {
+          "id": "a5",
+          "title": "Juros altos e demanda externa fraca pesam sobre a indústria, aponta relatório",
+          "source": "Revista Protótipo",
+          "url": "https://example.com/economia-politica/noticia-5",
+          "publishedAt": "2026-12-13T07:00:00.000Z"
+        },
+        {
+          "id": "a6",
+          "title": "Senado aprova política nacional de economia circular",
+          "source": "Jornal Simulado",
+          "url": "https://example.com/economia-politica/noticia-6",
+          "publishedAt": "2026-12-11T20:00:00.000Z"
+        },
+        {
+          "id": "a7",
+          "title": "Oposição apresenta 40 emendas ao pacote fiscal",
+          "source": "TV Demonstração",
+          "url": "https://example.com/economia-politica/noticia-7",
+          "publishedAt": "2026-12-10T16:00:00.000Z"
+        },
+        {
+          "id": "a8",
+          "title": "Inflação de serviços segue pressionada em novembro",
+          "source": "Agência Modelo",
+          "url": "https://example.com/economia-politica/noticia-8",
+          "publishedAt": "2026-12-09T10:00:00.000Z"
+        },
+        {
+          "id": "a9",
+          "title": "Entenda o que muda com o pacote de ajuste fiscal",
+          "source": "Folha Exemplo",
+          "url": "https://example.com/economia-politica/noticia-9",
+          "publishedAt": "2026-12-08T13:00:00.000Z"
+        },
+        {
+          "id": "a10",
+          "title": "Indústria recua 0,8% em outubro, terceiro mês de queda",
+          "source": "Portal Fictício",
+          "url": "https://example.com/economia-politica/noticia-10",
+          "publishedAt": "2026-12-06T08:00:00.000Z"
+        },
+        {
+          "id": "a11",
+          "title": "Ministro defende fundo de investimentos como 'política de Estado'",
+          "source": "Gazeta Teste",
+          "url": "https://example.com/economia-politica/noticia-11",
+          "publishedAt": "2026-12-05T19:00:00.000Z"
+        },
+        {
+          "id": "a12",
+          "title": "Governo apresenta pacote de ajuste fiscal com corte de despesas obrigatórias",
+          "source": "Rádio Amostra",
+          "url": "https://example.com/economia-politica/noticia-12",
+          "publishedAt": "2026-12-03T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "saude-sociedade",
+      "name": "Saúde e sociedade",
+      "headline": "[EXEMPLO] Campanha de vacinação é ampliada após alta de casos de doença respiratória, e novo ministério da segurança começa a operar",
+      "summary": "O Ministério da Saúde ampliou a campanha de vacinação contra uma doença respiratória depois de três semanas de alta nos casos em capitais do Sudeste. Postos terão horário estendido nos fins de semana.\n\nNa segurança pública, o novo ministério criado por medida provisória iniciou suas atividades e apresentou uma matriz curricular única para a formação de policiais.",
+      "keyPoints": [
+        {
+          "text": "Casos de doença respiratória subiram por três semanas seguidas em capitais do Sudeste, segundo boletim epidemiológico.",
+          "sources": [
+            "a5",
+            "a10"
+          ]
+        },
+        {
+          "text": "Campanha de vacinação foi ampliada para todas as faixas etárias acima de 5 anos, com postos abertos aos sábados e domingos.",
+          "sources": [
+            "a2",
+            "a4"
+          ]
+        },
+        {
+          "text": "Medida provisória recriou o Ministério da Segurança Pública; o Congresso tem 120 dias para analisar o texto.",
+          "sources": [
+            "a12",
+            "a7"
+          ]
+        },
+        {
+          "text": "Nova matriz curricular nacional unifica conteúdos mínimos na formação de profissionais de segurança.",
+          "sources": [
+            "a1"
+          ]
+        },
+        {
+          "text": "Programa de medicamentos pediátricos amplia lista de remédios gratuitos em farmácias credenciadas.",
+          "sources": [
+            "a6"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-03",
+          "text": "Medida provisória recria o Ministério da Segurança Pública",
+          "sources": [
+            "a12"
+          ]
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Boletim aponta segunda semana de alta de casos respiratórios",
+          "sources": [
+            "a10"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Programa amplia oferta de medicamentos pediátricos gratuitos",
+          "sources": [
+            "a6"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Ministério da Saúde amplia faixa etária da vacinação",
+          "sources": [
+            "a4"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Lançada matriz curricular nacional para formação de policiais",
+          "sources": [
+            "a1"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "a1",
+          "title": "Segurança pública ganha matriz curricular nacional para formação de policiais",
+          "source": "TV Demonstração",
+          "url": "https://example.com/saude-sociedade/noticia-1",
+          "publishedAt": "2026-12-17T14:00:00.000Z"
+        },
+        {
+          "id": "a2",
+          "title": "Postos de saúde abrem no fim de semana para vacinação",
+          "source": "Agência Modelo",
+          "url": "https://example.com/saude-sociedade/noticia-2",
+          "publishedAt": "2026-12-16T09:00:00.000Z"
+        },
+        {
+          "id": "a3",
+          "title": "Estados reforçam leitos pediátricos diante de alta de casos",
+          "source": "Folha Exemplo",
+          "url": "https://example.com/saude-sociedade/noticia-3",
+          "publishedAt": "2026-12-15T18:00:00.000Z"
+        },
+        {
+          "id": "a4",
+          "title": "Ministério da Saúde amplia vacinação para maiores de 5 anos",
+          "source": "Portal Fictício",
+          "url": "https://example.com/saude-sociedade/noticia-4",
+          "publishedAt": "2026-12-14T11:00:00.000Z"
+        },
+        {
+          "id": "a5",
+          "title": "Casos de doença respiratória sobem pela terceira semana",
+          "source": "Gazeta Teste",
+          "url": "https://example.com/saude-sociedade/noticia-5",
+          "publishedAt": "2026-12-13T07:00:00.000Z"
+        },
+        {
+          "id": "a6",
+          "title": "Programa amplia lista de medicamentos pediátricos gratuitos",
+          "source": "Rádio Amostra",
+          "url": "https://example.com/saude-sociedade/noticia-6",
+          "publishedAt": "2026-12-11T20:00:00.000Z"
+        },
+        {
+          "id": "a7",
+          "title": "Congresso instala comissão para analisar MP da Segurança Pública",
+          "source": "Revista Protótipo",
+          "url": "https://example.com/saude-sociedade/noticia-7",
+          "publishedAt": "2026-12-10T16:00:00.000Z"
+        },
+        {
+          "id": "a8",
+          "title": "Pesquisa mostra desigualdade salarial entre mulheres na segurança",
+          "source": "Jornal Simulado",
+          "url": "https://example.com/saude-sociedade/noticia-8",
+          "publishedAt": "2026-12-09T10:00:00.000Z"
+        },
+        {
+          "id": "a9",
+          "title": "Especialistas recomendam máscara em locais fechados e cheios",
+          "source": "TV Demonstração",
+          "url": "https://example.com/saude-sociedade/noticia-9",
+          "publishedAt": "2026-12-08T13:00:00.000Z"
+        },
+        {
+          "id": "a10",
+          "title": "Boletim aponta alta de casos respiratórios no Sudeste",
+          "source": "Agência Modelo",
+          "url": "https://example.com/saude-sociedade/noticia-10",
+          "publishedAt": "2026-12-06T08:00:00.000Z"
+        },
+        {
+          "id": "a11",
+          "title": "Escolas públicas ampliam programa de saúde mental para adolescentes",
+          "source": "Folha Exemplo",
+          "url": "https://example.com/saude-sociedade/noticia-11",
+          "publishedAt": "2026-12-05T19:00:00.000Z"
+        },
+        {
+          "id": "a12",
+          "title": "Medida provisória recria o Ministério da Segurança Pública",
+          "source": "Portal Fictício",
+          "url": "https://example.com/saude-sociedade/noticia-12",
+          "publishedAt": "2026-12-03T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cultura-tv-esportes",
+      "name": "Cultura, TV e esportes",
+      "headline": "[EXEMPLO] Calendário do futebol feminino de 2027 é oficializado e Plano Nacional de Cultura vira lei com vigência de dez anos",
+      "summary": "A confederação de futebol divulgou o calendário feminino de 2027, ajustado ao ano de Copa do Mundo no país. O Senado aprovou isenções tributárias ligadas ao torneio.\n\nNa cultura, foi sancionada a lei do Plano Nacional de Cultura, e a regulação de streaming avançou. Na TV, a emissora líder confirmou a próxima novela das nove.",
+      "keyPoints": [
+        {
+          "text": "Calendário do futebol feminino de 2027 prevê pausa nos campeonatos nacionais durante a Copa do Mundo.",
+          "sources": [
+            "a1",
+            "a5"
+          ]
+        },
+        {
+          "text": "Senado aprovou isenções tributárias para a organização da Copa do Mundo Feminina de 2027.",
+          "sources": [
+            "a3"
+          ]
+        },
+        {
+          "text": "Lei institui o Plano Nacional de Cultura com metas para os próximos dez anos.",
+          "sources": [
+            "a6"
+          ]
+        },
+        {
+          "text": "Senado aprovou regulação dos serviços de vídeo sob demanda, com cota para conteúdo nacional.",
+          "sources": [
+            "a9"
+          ]
+        },
+        {
+          "text": "Emissora confirmou elenco e data de estreia da próxima novela do horário nobre.",
+          "sources": [
+            "a7",
+            "a11"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-06",
+          "text": "Sorteio define grupos da Copa do Mundo Feminina",
+          "sources": [
+            "a10"
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Senado aprova regulação do vídeo sob demanda",
+          "sources": [
+            "a9"
+          ]
+        },
+        {
+          "date": "2026-12-10",
+          "text": "Emissora confirma próxima novela das nove",
+          "sources": [
+            "a7"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": "Lei do Plano Nacional de Cultura é sancionada",
+          "sources": [
+            "a6"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Confederação oficializa calendário do futebol feminino de 2027",
+          "sources": [
+            "a1"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "a1",
+          "title": "Confederação oficializa calendário do futebol feminino de 2027",
+          "source": "Gazeta Teste",
+          "url": "https://example.com/cultura-tv-esportes/noticia-1",
+          "publishedAt": "2026-12-17T14:00:00.000Z"
+        },
+        {
+          "id": "a2",
+          "title": "Festival de música anuncia vencedores da 17ª edição",
+          "source": "Rádio Amostra",
+          "url": "https://example.com/cultura-tv-esportes/noticia-2",
+          "publishedAt": "2026-12-16T09:00:00.000Z"
+        },
+        {
+          "id": "a3",
+          "title": "Senado aprova isenções tributárias para Copa Feminina de 2027",
+          "source": "Revista Protótipo",
+          "url": "https://example.com/cultura-tv-esportes/noticia-3",
+          "publishedAt": "2026-12-15T18:00:00.000Z"
+        },
+        {
+          "id": "a4",
+          "title": "Cinemas registram melhor bilheteria de dezembro em cinco anos",
+          "source": "Jornal Simulado",
+          "url": "https://example.com/cultura-tv-esportes/noticia-4",
+          "publishedAt": "2026-12-14T11:00:00.000Z"
+        },
+        {
+          "id": "a5",
+          "title": "Clubes pedem ajuste em datas do campeonato feminino",
+          "source": "TV Demonstração",
+          "url": "https://example.com/cultura-tv-esportes/noticia-5",
+          "publishedAt": "2026-12-13T07:00:00.000Z"
+        },
+        {
+          "id": "a6",
+          "title": "Plano Nacional de Cultura vira lei com duração de dez anos",
+          "source": "Agência Modelo",
+          "url": "https://example.com/cultura-tv-esportes/noticia-6",
+          "publishedAt": "2026-12-11T20:00:00.000Z"
+        },
+        {
+          "id": "a7",
+          "title": "Emissora confirma elenco da próxima novela das nove",
+          "source": "Folha Exemplo",
+          "url": "https://example.com/cultura-tv-esportes/noticia-7",
+          "publishedAt": "2026-12-10T16:00:00.000Z"
+        },
+        {
+          "id": "a8",
+          "title": "Prêmio de TV divulga indicados a melhor programa do ano",
+          "source": "Portal Fictício",
+          "url": "https://example.com/cultura-tv-esportes/noticia-8",
+          "publishedAt": "2026-12-09T10:00:00.000Z"
+        },
+        {
+          "id": "a9",
+          "title": "Senado aprova regulação de serviços de vídeo sob demanda",
+          "source": "Gazeta Teste",
+          "url": "https://example.com/cultura-tv-esportes/noticia-9",
+          "publishedAt": "2026-12-08T13:00:00.000Z"
+        },
+        {
+          "id": "a10",
+          "title": "Sorteio define grupos da Copa do Mundo Feminina",
+          "source": "Rádio Amostra",
+          "url": "https://example.com/cultura-tv-esportes/noticia-10",
+          "publishedAt": "2026-12-06T08:00:00.000Z"
+        },
+        {
+          "id": "a11",
+          "title": "Novela das nove estreia em fevereiro, anuncia emissora",
+          "source": "Revista Protótipo",
+          "url": "https://example.com/cultura-tv-esportes/noticia-11",
+          "publishedAt": "2026-12-05T19:00:00.000Z"
+        },
+        {
+          "id": "a12",
+          "title": "Edital destina recursos a produções audiovisuais regionais",
+          "source": "Jornal Simulado",
+          "url": "https://example.com/cultura-tv-esportes/noticia-12",
+          "publishedAt": "2026-12-03T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mundo",
+      "name": "Mundo",
+      "headline": "[EXEMPLO] Cúpula do G20 termina sem declaração conjunta e tensões no Oriente Médio voltam a pressionar o preço do petróleo",
+      "summary": "A cúpula do G20 terminou sem declaração final assinada por todos os membros; o Brasil rejeitou o texto divulgado pelo país anfitrião. O impasse girou em torno de tarifas comerciais e conflitos armados.\n\nNo Oriente Médio, novos ataques elevaram o preço do petróleo, e um ataque a uma base de paz da ONU deixou quatro militares mortos.",
+      "keyPoints": [
+        {
+          "text": "Brasil rejeitou a declaração do G20 divulgada pelo anfitrião, alegando que o texto não refletia o consenso.",
+          "sources": [
+            "a3",
+            "a5"
+          ]
+        },
+        {
+          "text": "Petróleo fechou em alta por dois dias seguidos após novos ataques que afetaram rotas de abastecimento.",
+          "sources": [
+            "a2",
+            "a4"
+          ]
+        },
+        {
+          "text": "Quatro integrantes de uma missão de paz da ONU morreram em ataque; investigação foi aberta.",
+          "sources": [
+            "a1"
+          ]
+        },
+        {
+          "text": "Mais de 130 países assinaram declaração em defesa das regras humanitárias em conflitos armados.",
+          "sources": [
+            "a8"
+          ]
+        },
+        {
+          "text": "Eleição antecipada em país europeu levou coalizão conservadora ao governo, com promessa de endurecer regras migratórias.",
+          "sources": [
+            "a11"
+          ]
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-05",
+          "text": "Coalizão conservadora vence eleição antecipada na Europa",
+          "sources": [
+            "a11"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Mais de 130 países assinam declaração sobre regras de guerra",
+          "sources": [
+            "a8"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "text": "Cúpula do G20 termina sem declaração conjunta",
+          "sources": [
+            "a5"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Petróleo sobe após novos ataques no Oriente Médio",
+          "sources": [
+            "a4"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "text": "Ataque mata quatro integrantes de missão de paz da ONU",
+          "sources": [
+            "a1"
+          ]
+        }
+      ],
+      "articles": [
+        {
+          "id": "a1",
+          "title": "Ataque mata quatro integrantes de missão de paz da ONU",
+          "source": "Revista Protótipo",
+          "url": "https://example.com/mundo/noticia-1",
+          "publishedAt": "2026-12-17T14:00:00.000Z"
+        },
+        {
+          "id": "a2",
+          "title": "Petróleo fecha em alta em meio a tensões no Oriente Médio",
+          "source": "Jornal Simulado",
+          "url": "https://example.com/mundo/noticia-2",
+          "publishedAt": "2026-12-16T09:00:00.000Z"
+        },
+        {
+          "id": "a3",
+          "title": "Brasil rejeita declaração do G20 divulgada pelo país anfitrião",
+          "source": "TV Demonstração",
+          "url": "https://example.com/mundo/noticia-3",
+          "publishedAt": "2026-12-15T18:00:00.000Z"
+        },
+        {
+          "id": "a4",
+          "title": "Petróleo sobe com novos ataques que ameaçam abastecimento",
+          "source": "Agência Modelo",
+          "url": "https://example.com/mundo/noticia-4",
+          "publishedAt": "2026-12-14T11:00:00.000Z"
+        },
+        {
+          "id": "a5",
+          "title": "Cúpula do G20 termina sem declaração conjunta",
+          "source": "Folha Exemplo",
+          "url": "https://example.com/mundo/noticia-5",
+          "publishedAt": "2026-12-13T07:00:00.000Z"
+        },
+        {
+          "id": "a6",
+          "title": "Líderes europeus discutem fundo comum de defesa",
+          "source": "Portal Fictício",
+          "url": "https://example.com/mundo/noticia-6",
+          "publishedAt": "2026-12-11T20:00:00.000Z"
+        },
+        {
+          "id": "a7",
+          "title": "Imprensa internacional destaca impasse comercial no G20",
+          "source": "Gazeta Teste",
+          "url": "https://example.com/mundo/noticia-7",
+          "publishedAt": "2026-12-10T16:00:00.000Z"
+        },
+        {
+          "id": "a8",
+          "title": "Brasil e outros 132 países assinam declaração sobre regras de guerra",
+          "source": "Rádio Amostra",
+          "url": "https://example.com/mundo/noticia-8",
+          "publishedAt": "2026-12-09T10:00:00.000Z"
+        },
+        {
+          "id": "a9",
+          "title": "ONU pede cessar-fogo imediato e acesso humanitário",
+          "source": "Revista Protótipo",
+          "url": "https://example.com/mundo/noticia-9",
+          "publishedAt": "2026-12-08T13:00:00.000Z"
+        },
+        {
+          "id": "a10",
+          "title": "Tarifas comerciais dominam agenda de ministros do G20",
+          "source": "Jornal Simulado",
+          "url": "https://example.com/mundo/noticia-10",
+          "publishedAt": "2026-12-06T08:00:00.000Z"
+        },
+        {
+          "id": "a11",
+          "title": "Coalizão conservadora vence eleição antecipada e promete regras migratórias mais duras",
+          "source": "TV Demonstração",
+          "url": "https://example.com/mundo/noticia-11",
+          "publishedAt": "2026-12-05T19:00:00.000Z"
+        },
+        {
+          "id": "a12",
+          "title": "Relatório aponta aumento da violência política no mundo",
+          "source": "Agência Modelo",
+          "url": "https://example.com/mundo/noticia-12",
+          "publishedAt": "2026-12-03T12:00:00.000Z"
+        }
+      ]
+    }
+  ]
+}

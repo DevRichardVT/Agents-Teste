@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resumo · notícias das últimas duas semanas</title>
+<meta name="description" content="Resumo diário, gerado por IA, das notícias dos últimos 14 dias em economia e política, saúde e sociedade, cultura, TV e esportes e mundo, com link para cada fonte.">
+<meta name="theme-color" content="#1f4e9c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <g id="modulo">
+      <rect width="15" height="15" fill="#1f4e9c"/>
+      <path class="acc" d="M0 0H10A10 10 0 0 1 0 10Z" fill="#fff"/>
+      <rect x="5" y="12" width="10" height="3" fill="#fff"/>
+      <rect x=".4" y=".4" width="14.2" height="14.2" fill="none" stroke="#fff" stroke-width=".8"/>
+    </g>
+  </defs>
+</svg>
+
+<header class="mast">
+  <h1>Resumo</h1>
+  <p class="mast-window" id="janela"><span class="ph" style="width:16em"></span></p>
+  <p class="mast-note" id="nota"><span class="ph" style="width:20em"></span></p>
+  <p class="mast-sample" id="exemplo" hidden>Dados de exemplo · <a href="./">ver o resumo de hoje</a></p>
+</header>
+
+<main id="conteudo" aria-busy="true">
+  <div class="top">
+    <section class="lead" id="destaque" aria-labelledby="lead-title">
+      <div class="panel lead-panel">
+        <svg class="tiles" aria-hidden="true" focusable="false"></svg>
+        <div class="lead-window">
+          <h2 id="lead-title"><span class="ph" style="width:92%"></span><span class="ph" style="width:70%"></span></h2>
+        </div>
+      </div>
+      <div class="lead-body">
+        <p class="lead-text"><span class="ph"></span><span class="ph"></span><span class="ph" style="width:55%"></span></p>
+      </div>
+    </section>
+
+    <nav class="topics-nav" aria-label="Temas">
+      <ul>
+        <li><span class="nav-item"><span class="panel nav-panel"><svg class="tiles" aria-hidden="true" focusable="false"></svg></span><span class="nav-text"><span class="ph" style="width:9em"></span><span class="ph"></span><span class="ph" style="width:60%"></span></span></span></li>
+        <li><span class="nav-item"><span class="panel nav-panel"><svg class="tiles" aria-hidden="true" focusable="false"></svg></span><span class="nav-text"><span class="ph" style="width:9em"></span><span class="ph"></span><span class="ph" style="width:60%"></span></span></span></li>
+        <li><span class="nav-item"><span class="panel nav-panel"><svg class="tiles" aria-hidden="true" focusable="false"></svg></span><span class="nav-text"><span class="ph" style="width:9em"></span><span class="ph"></span><span class="ph" style="width:60%"></span></span></span></li>
+        <li><span class="nav-item"><span class="panel nav-panel"><svg class="tiles" aria-hidden="true" focusable="false"></svg></span><span class="nav-text"><span class="ph" style="width:9em"></span><span class="ph"></span><span class="ph" style="width:60%"></span></span></span></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="topics" id="temas"></div>
+</main>
+
+<footer class="foot">
+  <p id="aviso">Os resumos desta página são gerados por IA a partir das manchetes das fontes listadas em cada tema e podem conter erros. Antes de repassar uma informação, confira a notícia original.</p>
+  <p id="veiculos"></p>
+</footer>
+</body>
+</html>

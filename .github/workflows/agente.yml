@@ -3,21 +3,59 @@ on:
   schedule:
     - cron: "0 11 * * *"   # 08:00 em Brasília
   workflow_dispatch:
-permissions:
-  contents: write
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "!site/briefing.json"   # evita redeploy duplicado pelo commit do bot
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
   rodar:
+    # No push só faz deploy; o agente roda no cron/manual.
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
       - run: node agente.mjs
         env:
-          TOPIC: "Tempestades no mundo inteiro"   # troque pelo seu assunto
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - run: |
           git config user.name "agente"
           git config user.email "agente@users.noreply.github.com"
-          git add ultimas.md
-          git commit -m "atualiza noticias" || exit 0
+          git add site/briefing.json
+          git commit -m "atualiza briefing" || exit 0
           git push
+
+  deploy:
+    needs: rodar
+    # push: rodar é pulado (skipped) e segue para o deploy; se rodar falhar, não há deploy.
+    if: ${{ !cancelled() && (needs.rodar.result == 'success' || needs.rodar.result == 'skipped') }}
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # pega o commit novo do briefing
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
