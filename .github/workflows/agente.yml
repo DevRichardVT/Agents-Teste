@@ -1,0 +1,23 @@
+name: agente
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 08:00 em Brasília
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rodar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node agente.mjs
+        env:
+          TOPIC: "Tempestades no mundo inteiro"   # troque pelo seu assunto
+      - run: |
+          git config user.name "agente"
+          git config user.email "agente@users.noreply.github.com"
+          git add ultimas.md
+          git commit -m "atualiza noticias" || exit 0
+          git push
