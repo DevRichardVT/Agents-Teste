@@ -151,7 +151,7 @@ main { max-width: 1440px; margin: 0 auto; padding: 0 var(--edge); }
 }
 .lead-body { max-width: 37em; padding-top: 26px; }
 .lead-text { font-size: 18px; line-height: 1.6; }
-.lead-runin { font-family: "Jost", sans-serif; font-weight: 700; }
+.lead-runin { font-family: var(--sans); font-weight: 700; }
 
 .topics-nav ul { display: grid; gap: 40px; }
 .nav-item {
