@@ -164,16 +164,16 @@ function sourceBand(ids, byId) {
 
 function render(data, sample) {
   if (!data || !Array.isArray(data.topics) || !data.topics.length) throw new Error("briefing sem temas");
-  const topics = data.topics.map((t, i) => ({
+  const topics = data.topics.filter(Boolean).map((t, i) => ({
     ...t,
     id: str(t.id) || `tema-${i + 1}`,
     style: styleFor(t, i),
-    articles: Array.isArray(t.articles) ? t.articles : [],
-    keyPoints: Array.isArray(t.keyPoints) ? t.keyPoints : [],
-    timeline: Array.isArray(t.timeline) ? t.timeline : [],
+    articles: Array.isArray(t.articles) ? t.articles.filter(Boolean) : [],
+    keyPoints: Array.isArray(t.keyPoints) ? t.keyPoints.filter(Boolean) : [],
+    timeline: Array.isArray(t.timeline) ? t.timeline.filter(Boolean) : [],
   }));
   topics.forEach((t) => (t.byId = new Map(t.articles.map((a) => [a.id, a]))));
-  const total = new Set(topics.flatMap((t) => t.articles.map((a) => a.url))).size; // same article in two topics counts once
+  const total = new Set(topics.flatMap((t) => t.articles.map((a) => a.url || a.title))).size; // same article in two topics counts once
 
   // masthead
   $("#janela").textContent = rangeText(ymd(data.windowStart), ymd(data.windowEnd));
@@ -187,7 +187,11 @@ function render(data, sample) {
   $("#lead-title").textContent = str(lead.title);
   const body = $(".lead-body");
   body.replaceChildren();
-  if (lead.text) body.append(el("p", "lead-text", lead.text));
+  if (lead.text) {
+    const p = el("p", "lead-text");
+    p.append(el("strong", "lead-runin", "O destaque do dia."), " ", str(lead.text));
+    body.append(p);
+  }
   const leadBand = sourceBand(lead.sources, leadTopic.byId);
   if (leadBand) body.append(leadBand);
   register($(".lead-panel"), leadTopic.style, true);

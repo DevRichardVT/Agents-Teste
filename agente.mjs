@@ -48,7 +48,7 @@ export async function fetchTopic(topic, since) {
   const lists = [];
   for (const q of topic.queries) {
     for (let attempt = 1; ; attempt++) {
-      const res = await fetch(`https://news.google.com/rss/search?q=${encodeURIComponent(`${q} when:${DAYS}d`)}&hl=pt-BR&gl=BR&ceid=BR:pt-419`);
+      const res = await fetch(`https://news.google.com/rss/search?q=${encodeURIComponent(`${q} when:${DAYS}d`)}&hl=pt-BR&gl=BR&ceid=BR:pt-419`, { signal: AbortSignal.timeout(30_000) });
       if (res.ok) { lists.push(parseRss(await res.text(), since)); break; }
       if (attempt === 4 || (res.status !== 429 && res.status < 500)) throw new Error(`Google News respondeu ${res.status} para "${q}"`);
       await new Promise((r) => setTimeout(r, attempt * 10_000));
@@ -66,11 +66,11 @@ export function keepCited(items, articles) {
 }
 
 export function cleanTopic(s, articles, windowStart, windowEnd) {
-  const keyPoints = keepCited(s.keyPoints, articles).slice(0, 5);
+  const keyPoints = keepCited(s.keyPoints, articles).slice(0, 4);
   const timeline = keepCited(s.timeline, articles)
     .filter((t) => t.date >= windowStart && t.date <= windowEnd)
     .sort((a, b) => a.date.localeCompare(b.date))
-    .slice(0, 6);
+    .slice(0, 4);
   if (!s.headline || !s.summary || !keyPoints.length || !timeline.length) throw new Error("resumo sem pontos com fonte válida");
   return { headline: s.headline, summary: s.summary, keyPoints, timeline };
 }
@@ -124,8 +124,9 @@ async function summarise(client, topic, articles, windowStart, windowEnd) {
 Formato:
 - headline: uma frase, até 140 caracteres, dizendo onde o assunto está agora.
 - summary: no máximo 2 parágrafos curtos separados por uma linha em branco, até 600 caracteres no total.
-- keyPoints: 3 a 5 pontos, cada um com até 220 caracteres.
-- timeline: 3 a 6 marcos em ordem cronológica, cada um com até 140 caracteres e data AAAA-MM-DD entre ${windowStart} e ${windowEnd} (use a data de publicação do artigo citado).`;
+- keyPoints: 3 a 4 pontos, cada um com até 220 caracteres.
+- timeline: 3 a 4 marcos em ordem cronológica, cada um com até 140 caracteres e data AAAA-MM-DD entre ${windowStart} e ${windowEnd} (use a data de publicação do artigo citado).
+- Não repita: a timeline traz só acontecimentos datados que não estão nos keyPoints, e o summary não repete o headline, os keyPoints nem a timeline: ele explica contexto e consequência, os fatos ficam nos pontos e na timeline.`;
   const input = articles.map(({ id, title, source, publishedAt }) => ({ id, title, source, publishedAt }));
   const s = await ask(client, system, `Tema: ${topic.name}\nPeríodo: ${windowStart} a ${windowEnd}\n\nArtigos:\n${JSON.stringify(input, null, 1)}`, TOPIC_SCHEMA);
   return cleanTopic(s, articles, windowStart, windowEnd);
@@ -136,7 +137,7 @@ async function pickLead(client, topics) {
 Escolha o desenvolvimento mais importante dos últimos 14 dias entre todos os temas: o destaque do dia.
 - topicId: o id do tema escolhido.
 - title: até 90 caracteres.
-- text: 2 frases, até 320 caracteres no total.
+- text: 2 frases, até 320 caracteres no total, dizendo por que este é o fato mais importante; não repita o headline nem os pontos do tema.
 - sources: ids de artigos citados nos pontos do tema escolhido.`;
   const input = topics.map(({ id, name, headline, keyPoints }) => ({ id, name, headline, keyPoints }));
   const schema = item({ topicId: { type: "string", enum: topics.map((t) => t.id) }, title: { type: "string" } });
@@ -144,6 +145,8 @@ Escolha o desenvolvimento mais importante dos últimos 14 dias entre todos os te
 }
 
 async function main() {
+  if (!process.env.ANTHROPIC_API_KEY)
+    throw new Error("ANTHROPIC_API_KEY vazia: crie o segredo em Settings > Secrets and variables > Actions do repositório.");
   const now = new Date();
   const since = new Date(now - DAYS * 864e5);
   const windowStart = since.toISOString().slice(0, 10), windowEnd = now.toISOString().slice(0, 10);

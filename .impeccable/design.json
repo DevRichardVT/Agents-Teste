@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "title": "Design System: Resumo",
+  "extensions": {
+    "colorMeta": {
+      "athos-blue": { "role": "primary", "displayName": "Athos Blue", "canonical": "#1f4e9c", "tonalRamp": ["oklch(15% 0.05 262)", "oklch(25% 0.09 262)", "oklch(35% 0.12 262)", "oklch(44% 0.13 262)", "oklch(55% 0.12 262)", "oklch(67% 0.09 262)", "oklch(80% 0.05 262)", "oklch(95% 0.015 262)"] },
+      "ochre": { "role": "secondary", "displayName": "Ochre (Economia e política)", "canonical": "#e9b44c", "tonalRamp": ["oklch(15% 0.03 80)", "oklch(30% 0.06 80)", "oklch(45% 0.09 80)", "oklch(60% 0.12 80)", "oklch(72% 0.13 80)", "oklch(80% 0.13 80)", "oklch(88% 0.08 80)", "oklch(95% 0.03 80)"] },
+      "jade": { "role": "secondary", "displayName": "Jade (Saúde e sociedade)", "canonical": "#2f8f6b", "tonalRamp": ["oklch(15% 0.03 163)", "oklch(27% 0.06 163)", "oklch(40% 0.08 163)", "oklch(50% 0.1 163)", "oklch(58% 0.1 163)", "oklch(70% 0.08 163)", "oklch(83% 0.05 163)", "oklch(95% 0.015 163)"] },
+      "brick": { "role": "secondary", "displayName": "Brick (Cultura, TV e esportes)", "canonical": "#c8452c", "tonalRamp": ["oklch(15% 0.04 35)", "oklch(27% 0.09 35)", "oklch(40% 0.14 35)", "oklch(50% 0.16 35)", "oklch(57% 0.17 35)", "oklch(68% 0.12 35)", "oklch(82% 0.06 35)", "oklch(95% 0.015 35)"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#111111", "tonalRamp": ["#111111", "#2b2b2b", "#454545", "#5f5f5f", "#7a7a7a", "#a3a3a3", "#cfcfcf", "#f0f0f0"] },
+      "wall": { "role": "neutral", "displayName": "Wall", "canonical": "#ffffff", "tonalRamp": ["#262626", "#404040", "#5c5c5c", "#7a7a7a", "#9e9e9e", "#c4c4c4", "#e8e8e8", "#ffffff"] },
+      "quiet-slate": { "role": "neutral", "displayName": "Quiet Slate", "canonical": "#44506a", "tonalRamp": ["oklch(15% 0.02 268)", "oklch(28% 0.035 268)", "oklch(36% 0.04 268)", "oklch(43% 0.04 268)", "oklch(55% 0.035 268)", "oklch(68% 0.03 268)", "oklch(82% 0.02 268)", "oklch(95% 0.01 268)"] },
+      "hush": { "role": "neutral", "displayName": "Hush", "canonical": "#e6ebf3", "tonalRamp": ["oklch(15% 0.012 260)", "oklch(30% 0.015 260)", "oklch(45% 0.015 260)", "oklch(60% 0.015 260)", "oklch(75% 0.014 260)", "oklch(85% 0.013 260)", "oklch(94% 0.012 260)", "oklch(97% 0.006 260)"] },
+      "joint-blue": { "role": "neutral", "displayName": "Joint Blue", "canonical": "#6f86b0", "tonalRamp": ["oklch(15% 0.03 262)", "oklch(28% 0.05 262)", "oklch(42% 0.06 262)", "oklch(50% 0.065 262)", "oklch(60% 0.07 262)", "oklch(72% 0.05 262)", "oklch(84% 0.03 262)", "oklch(95% 0.01 262)"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The Resumo masthead title only." },
+      "headline": { "displayName": "Headline", "purpose": "Topic name opening each section." },
+      "lead-title": { "displayName": "Lead title", "purpose": "White title inside the inverted lead window." },
+      "title": { "displayName": "Title", "purpose": "The topic's one-sentence headline under its name." },
+      "subhead": { "displayName": "Subhead", "purpose": "Pontos principais and Linha do tempo headings." },
+      "topic-name": { "displayName": "Topic name", "purpose": "Name beside each small nav panel." },
+      "body": { "displayName": "Body", "purpose": "All running text: lead text, summaries, key points, timeline." },
+      "label": { "displayName": "Label", "purpose": "Source bands, source meta and footer." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(.16, 1, .3, 1)", "purpose": "Single easing for all tile motion." },
+      { "name": "tile-turn-in", "value": "300ms, stagger spread 200ms along the panel diagonal", "purpose": "Lead panel tiles turn a quarter into place on first render." },
+      { "name": "tile-hover-turn", "value": "600ms", "purpose": "Nav panel tiles turn a quarter on hover and focus." },
+      { "name": "reduced-motion", "value": "prefers-reduced-motion: reduce", "purpose": "Disables tile turning and smooth scroll." }
+    ],
+    "breakpoints": [
+      { "name": "phone", "value": "max-width: 639px" },
+      { "name": "tablet", "value": "max-width: 1023px" },
+      { "name": "small-desktop", "value": "1024px to 1199px" },
+      { "name": "container", "value": "1440px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Lead window",
+      "kind": "custom",
+      "refersTo": "lead-window",
+      "description": "The day's destaque: a flat blue window inset in a tile panel, the only inverted surface.",
+      "html": "<div class=\"ds-lead\"><div class=\"ds-lead-window\"><h2>Governo anuncia novo pacote fiscal</h2></div></div>",
+      "css": ".ds-lead { padding: 72px 0 72px 36px; background-color: #1f4e9c; background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px); background-size: 36px 36px; } .ds-lead-window { width: 288px; min-height: 144px; padding: 27px 29px; background: #1f4e9c; color: #fff; } .ds-lead-window h2 { margin: 0; font: 600 28px/1.14 Jost, Futura, sans-serif; letter-spacing: -.005em; }"
+    },
+    {
+      "name": "Topic nav item",
+      "kind": "nav",
+      "refersTo": "topic-nav-item",
+      "description": "Small tile panel beside topic name and headline, linking to the section.",
+      "html": "<a class=\"ds-nav\" href=\"#\"><span class=\"ds-nav-panel\"></span><span><span class=\"ds-nav-name\">Economia e política</span><span class=\"ds-nav-head\">Câmara aprova texto-base da reforma.</span></span></a>",
+      "css": ".ds-nav { display: grid; grid-template-columns: auto 1fr; gap: 24px; color: #111; text-decoration: none; } .ds-nav-panel { width: 120px; height: 120px; background-color: #1f4e9c; background-image: radial-gradient(circle at 0 0, #e9b44c 10px, transparent 10.5px), linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px); background-size: 30px 30px; } .ds-nav-name { display: block; font: 700 17px/1.2 Jost, Futura, sans-serif; margin-bottom: 6px; } .ds-nav-head { display: block; font: 400 17px/1.42 'Source Serif 4', Georgia, serif; } .ds-nav:hover .ds-nav-name { text-decoration: underline; text-decoration-color: #e9b44c; text-decoration-thickness: 3px; text-underline-offset: .22em; } .ds-nav:focus-visible { outline: 3px solid #1f4e9c; outline-offset: 6px; } .ds-nav:active .ds-nav-name { text-decoration-color: #1f4e9c; }"
+    },
+    {
+      "name": "Source band",
+      "kind": "custom",
+      "refersTo": "source-band",
+      "description": "Dense small line of outlets under each claim, each linking to its article.",
+      "html": "<p class=\"ds-src\"><a href=\"#\">Agência Brasil</a><span class=\"ds-sep\">·</span><a href=\"#\">g1</a></p>",
+      "css": ".ds-src { margin: 0; font: 500 13px/1.45 Jost, Futura, sans-serif; letter-spacing: .02em; color: #111; } .ds-src a { color: inherit; text-decoration: underline; text-decoration-color: #6f86b0; text-decoration-thickness: 1px; text-underline-offset: .25em; } .ds-src a:hover { text-decoration-color: #1f4e9c; text-decoration-thickness: 2px; } .ds-src a:focus-visible { outline: 3px solid #1f4e9c; outline-offset: 3px; } .ds-src a:active { color: #1f4e9c; } .ds-sep { color: #44506a; padding: 0 .3em; }"
+    },
+    {
+      "name": "Key point",
+      "kind": "custom",
+      "description": "Key point with accent square bullet; the first point carries the topic mark underline.",
+      "html": "<ul class=\"ds-points\"><li><p><span class=\"ds-mark\">Inflação desacelera pelo terceiro mês.</span></p></li><li><p>Juros seguem estáveis.</p></li></ul>",
+      "css": ".ds-points { list-style: none; margin: 0; padding: 0; font: 400 18px/1.6 'Source Serif 4', Georgia, serif; color: #111; } .ds-points p { margin: 0; } .ds-points li { position: relative; padding-left: 26px; } .ds-points li + li { margin-top: 22px; } .ds-points li::before { content: ''; position: absolute; left: 0; top: .55em; width: 9px; height: 9px; background: #e9b44c; } .ds-mark { text-decoration: underline; text-decoration-color: #e9b44c; text-decoration-thickness: .3em; text-underline-offset: .06em; text-decoration-skip-ink: none; }"
+    },
+    {
+      "name": "Timeline row",
+      "kind": "custom",
+      "description": "Dated event: tabular Jost date column beside serif entry.",
+      "html": "<ol class=\"ds-tl\"><li><time>3 dez</time><p>Senado vota a proposta em primeiro turno.</p></li></ol>",
+      "css": ".ds-tl { list-style: none; margin: 0; padding: 0; } .ds-tl li { display: grid; grid-template-columns: 4.6rem 1fr; column-gap: 18px; } .ds-tl time { font: 500 15px/1.85 Jost, Futura, sans-serif; font-variant-numeric: tabular-nums; white-space: nowrap; color: #111; } .ds-tl p { margin: 0; font: 400 17px/1.55 'Source Serif 4', Georgia, serif; color: #111; }"
+    },
+    {
+      "name": "Sources disclosure",
+      "kind": "custom",
+      "description": "Native details listing every article of a topic.",
+      "html": "<details class=\"ds-fontes\"><summary>Fontes (12)</summary><ol><li><a href=\"#\">Título da notícia</a><span class=\"ds-meta\">g1 · 3 dez</span></li></ol></details>",
+      "css": ".ds-fontes summary { display: list-item; width: fit-content; cursor: pointer; font: 600 17px/1.4 Jost, Futura, sans-serif; color: #111; text-decoration: underline; text-decoration-color: #6f86b0; text-underline-offset: .25em; } .ds-fontes summary:hover { text-decoration-color: #1f4e9c; } .ds-fontes summary:focus-visible { outline: 3px solid #1f4e9c; outline-offset: 3px; } .ds-fontes summary:active { color: #1f4e9c; } .ds-fontes summary::marker { color: #1f4e9c; } .ds-fontes ol { list-style: none; margin: 20px 0 0; padding: 0; } .ds-fontes a { color: #111; font: 400 16px/1.45 'Source Serif 4', Georgia, serif; text-decoration-color: #6f86b0; } .ds-meta { display: block; margin-top: 2px; font: 500 13px/1.4 Jost, Futura, sans-serif; letter-spacing: .02em; color: #44506a; }"
+    },
+    {
+      "name": "Skip link",
+      "kind": "button",
+      "refersTo": "skip-link",
+      "description": "Blue skip-to-content link, revealed on focus.",
+      "html": "<a class=\"ds-skip\" href=\"#\">Pular para o conteúdo</a>",
+      "css": ".ds-skip { display: inline-block; padding: 8px 14px; background: #1f4e9c; color: #fff; font: 600 15px/1.2 Jost, Futura, sans-serif; text-decoration: none; } .ds-skip:hover { text-decoration: underline; } .ds-skip:focus-visible { outline: 3px solid #1f4e9c; outline-offset: 3px; } .ds-skip:active { background: #111; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "A Parede de Athos",
+    "overview": "The briefing is a Brasília wall by Athos Bulcão. Each topic owns a panel of glazed tiles generated from one 15x15 module turned through four positions, and the news is read on the white wall beside it. Every bit of colour is spent in the panels; everything else is wall, ink and generous open joints. The page refuses the news-portal grid of boxed headlines and the beige newsletter.\n\nReading happens in Source Serif 4 at a calm 18px; everything that names, labels or orients is set in Jost, the geometric sans that sits beside Brasília's modernism. Only one element is inverted: the day's lead, a flat blue window cut into its tile panel, carrying a white title. Sources sit under every claim as a dense small band, quieter than the prose they support.",
+    "keyCharacteristics": [
+      "One tile module, four rotations, a 4x2 rotation sequence per topic.",
+      "Colour lives only in panels; the accent escapes onto the wall solely as the topic's mark.",
+      "Square everywhere: no radii, no shadows, no bordered cards.",
+      "Wide open joints between topics instead of dividers.",
+      "Sources as a small, dense, underlined band under each point."
+    ],
+    "rules": [
+      { "name": "The Spent-in-Panels Rule", "body": "Colour belongs to tile panels. A topic's accent may leave its panel only as that topic's mark: the 9px square bullet of key points, the 0.3em underline on the first key point, and the 3px hover underline on its nav name. Nothing else on the wall takes colour.", "section": "colors" },
+      { "name": "The Single Inversion Rule", "body": "The lead window is the only surface with white type on blue. Topic openers, nav items and sections stay ink on wall.", "section": "colors" },
+      { "name": "The One Module Rule", "body": "Every pattern on the site is the `#modulo` tile rotated by quarter turns (0–3), laid by a 4-column, 2-row sequence per topic. New patterns are new sequences, never new tiles.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do build every pattern from the one 15x15 module rotated in quarter turns, with a 4x2 sequence per topic.",
+      "Do size panels in whole tiles (36px lead, 30px sections and nav, 24px phone) and let the lead window end on a tile joint.",
+      "Do keep accents inside panels; on the wall a topic accent appears only as its mark (square bullet, first-point underline, hover underline).",
+      "Do set reading text in Source Serif 4 at 18px / 1.6 and every name, label, date and source in Jost.",
+      "Do put a source band (Jost 500 13px) under every summarised point.",
+      "Do separate topics with open space (clamp(120px, 13vw, 200px)), not dividers.",
+      "Do honour `prefers-reduced-motion`: no tile turning, no smooth scroll."
+    ],
+    "donts": [
+      "Don't invert any surface other than the lead window; no other white-on-blue blocks.",
+      "Don't box text in bordered or shadowed cards; the panels are glazed tile fields, not containers for headlines.",
+      "Don't round containers or add shadows; curves belong only to the tile's arc.",
+      "Don't introduce a second tile module or a new accent per topic beyond Ochre, Jade, Brick and Athos Blue.",
+      "Don't use colour for text on the wall other than Ink, Quiet Slate and Athos Blue.",
+      "Don't add a beige or tinted page ground; the wall is pure white."
+    ]
+  }
+}

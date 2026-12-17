@@ -6,7 +6,7 @@
   "lead": {
     "topicId": "mundo",
     "title": "[EXEMPLO] G20 termina sem acordo e Brasil rejeita declaração do anfitrião",
-    "text": "A cúpula do G20 terminou sem declaração assinada por todos os membros, e o Brasil rejeitou o texto divulgado pelo país anfitrião. O impasse girou em torno de tarifas comerciais e conflitos armados.",
+    "text": "É o desdobramento de maior alcance porque revela falha de coordenação entre as maiores economias num momento de riscos para energia e segurança. Sem consenso, cai a capacidade de resposta conjunta a novas crises.",
     "sources": [
       "a3",
       "a5"
@@ -17,7 +17,7 @@
       "id": "economia-politica",
       "name": "Economia e política",
       "headline": "[EXEMPLO] Pacote de ajuste fiscal avança no Congresso enquanto projeções de crescimento para 2027 são revisadas para baixo",
-      "summary": "O governo apresentou um pacote de ajuste fiscal que combina corte de despesas e um novo fundo de investimentos. A proposta passou na comissão especial da Câmara e deve ir a plenário antes do recesso.\n\nNo mesmo período, instituições revisaram para baixo a projeção de crescimento de 2027, e o mercado elevou a estimativa de inflação para o fim deste ano.",
+      "summary": "O ajuste busca conter a dívida sem paralisar obras, mas enfrenta resistência da oposição e dúvidas sobre o efeito na atividade. Analistas ligam a revisão do PIB à combinação de juros altos e indústria em queda.\n\nO Senado também aprovou a política nacional de economia circular, que segue para sanção.",
       "keyPoints": [
         {
           "text": "Pacote fiscal prevê corte de despesas obrigatórias e cria fundo para investimentos em infraestrutura com parte da economia obtida.",
@@ -45,48 +45,35 @@
             "a4",
             "a8"
           ]
-        },
-        {
-          "text": "Senado aprovou projeto que cria política nacional de economia circular; texto segue para sanção.",
-          "sources": [
-            "a6"
-          ]
         }
       ],
       "timeline": [
         {
-          "date": "2026-12-03",
-          "text": "Governo apresenta pacote de ajuste fiscal com corte de despesas",
+          "date": "2026-12-05",
+          "text": "Ministro defende o fundo de investimentos como política de Estado",
           "sources": [
-            "a12"
+            "a11"
           ]
         },
         {
-          "date": "2026-12-08",
-          "text": "Economistas detalham impacto do pacote nas contas de 2027",
+          "date": "2026-12-06",
+          "text": "Indústria recua 0,8% em outubro, terceiro mês de queda",
           "sources": [
-            "a9"
+            "a10"
           ]
         },
         {
-          "date": "2026-12-14",
-          "text": "Mercado eleva projeção de inflação pela terceira semana",
+          "date": "2026-12-09",
+          "text": "Inflação de serviços segue pressionada em novembro",
           "sources": [
-            "a4"
+            "a8"
           ]
         },
         {
-          "date": "2026-12-15",
-          "text": "Comissão especial aprova texto-base do pacote fiscal",
+          "date": "2026-12-10",
+          "text": "Oposição apresenta 40 emendas ao pacote fiscal",
           "sources": [
-            "a3"
-          ]
-        },
-        {
-          "date": "2026-12-16",
-          "text": "Banco central corta previsão de crescimento de 2027 para 0,7%",
-          "sources": [
-            "a2"
+            "a7"
           ]
         }
       ],
@@ -181,7 +168,7 @@
       "id": "saude-sociedade",
       "name": "Saúde e sociedade",
       "headline": "[EXEMPLO] Campanha de vacinação é ampliada após alta de casos de doença respiratória, e novo ministério da segurança começa a operar",
-      "summary": "O Ministério da Saúde ampliou a campanha de vacinação contra uma doença respiratória depois de três semanas de alta nos casos em capitais do Sudeste. Postos terão horário estendido nos fins de semana.\n\nNa segurança pública, o novo ministério criado por medida provisória iniciou suas atividades e apresentou uma matriz curricular única para a formação de policiais.",
+      "summary": "Saúde e segurança dominaram a agenda social da quinzena, com o poder público reagindo a pressões imediatas em vez de planos de longo prazo.\n\nO impacto prático depende da adesão às vacinas nas próximas semanas e de como o Congresso tratará a nova estrutura da segurança pública.",
       "keyPoints": [
         {
           "text": "Casos de doença respiratória subiram por três semanas seguidas em capitais do Sudeste, segundo boletim epidemiológico.",
@@ -209,48 +196,35 @@
           "sources": [
             "a1"
           ]
-        },
-        {
-          "text": "Programa de medicamentos pediátricos amplia lista de remédios gratuitos em farmácias credenciadas.",
-          "sources": [
-            "a6"
-          ]
         }
       ],
       "timeline": [
         {
-          "date": "2026-12-03",
-          "text": "Medida provisória recria o Ministério da Segurança Pública",
+          "date": "2026-12-08",
+          "text": "Especialistas recomendam máscara em locais fechados e cheios",
           "sources": [
-            "a12"
+            "a9"
           ]
         },
         {
-          "date": "2026-12-06",
-          "text": "Boletim aponta segunda semana de alta de casos respiratórios",
+          "date": "2026-12-10",
+          "text": "Congresso instala comissão para analisar a MP da Segurança Pública",
           "sources": [
-            "a10"
+            "a7"
           ]
         },
         {
           "date": "2026-12-11",
-          "text": "Programa amplia oferta de medicamentos pediátricos gratuitos",
+          "text": "Programa amplia lista de medicamentos pediátricos gratuitos",
           "sources": [
             "a6"
           ]
         },
         {
-          "date": "2026-12-14",
-          "text": "Ministério da Saúde amplia faixa etária da vacinação",
+          "date": "2026-12-15",
+          "text": "Estados reforçam leitos pediátricos diante da alta de casos",
           "sources": [
-            "a4"
-          ]
-        },
-        {
-          "date": "2026-12-17",
-          "text": "Lançada matriz curricular nacional para formação de policiais",
-          "sources": [
-            "a1"
+            "a3"
           ]
         }
       ],
@@ -345,7 +319,7 @@
       "id": "cultura-tv-esportes",
       "name": "Cultura, TV e esportes",
       "headline": "[EXEMPLO] Calendário do futebol feminino de 2027 é oficializado e Plano Nacional de Cultura vira lei com vigência de dez anos",
-      "summary": "A confederação de futebol divulgou o calendário feminino de 2027, ajustado ao ano de Copa do Mundo no país. O Senado aprovou isenções tributárias ligadas ao torneio.\n\nNa cultura, foi sancionada a lei do Plano Nacional de Cultura, e a regulação de streaming avançou. Na TV, a emissora líder confirmou a próxima novela das nove.",
+      "summary": "A Copa de 2027 reorganiza a agenda do esporte, e clubes já pedem ajustes de datas. Na cultura, a nova lei dá previsibilidade às políticas do setor, e o streaming passa a ter regras próprias.\n\nOs cinemas tiveram a melhor bilheteria de dezembro em cinco anos.",
       "keyPoints": [
         {
           "text": "Calendário do futebol feminino de 2027 prevê pausa nos campeonatos nacionais durante a Copa do Mundo.",
@@ -371,49 +345,35 @@
           "sources": [
             "a9"
           ]
-        },
-        {
-          "text": "Emissora confirmou elenco e data de estreia da próxima novela do horário nobre.",
-          "sources": [
-            "a7",
-            "a11"
-          ]
         }
       ],
       "timeline": [
         {
+          "date": "2026-12-03",
+          "text": "Edital destina recursos a produções audiovisuais regionais",
+          "sources": [
+            "a12"
+          ]
+        },
+        {
+          "date": "2026-12-05",
+          "text": "Emissora anuncia estreia da novela das nove para fevereiro",
+          "sources": [
+            "a11"
+          ]
+        },
+        {
           "date": "2026-12-06",
-          "text": "Sorteio define grupos da Copa do Mundo Feminina",
+          "text": "Sorteio define os grupos da Copa do Mundo Feminina",
           "sources": [
             "a10"
           ]
         },
         {
-          "date": "2026-12-08",
-          "text": "Senado aprova regulação do vídeo sob demanda",
+          "date": "2026-12-09",
+          "text": "Prêmio de TV divulga indicados a melhor programa do ano",
           "sources": [
-            "a9"
-          ]
-        },
-        {
-          "date": "2026-12-10",
-          "text": "Emissora confirma próxima novela das nove",
-          "sources": [
-            "a7"
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "text": "Lei do Plano Nacional de Cultura é sancionada",
-          "sources": [
-            "a6"
-          ]
-        },
-        {
-          "date": "2026-12-17",
-          "text": "Confederação oficializa calendário do futebol feminino de 2027",
-          "sources": [
-            "a1"
+            "a8"
           ]
         }
       ],
@@ -508,7 +468,7 @@
       "id": "mundo",
       "name": "Mundo",
       "headline": "[EXEMPLO] Cúpula do G20 termina sem declaração conjunta e tensões no Oriente Médio voltam a pressionar o preço do petróleo",
-      "summary": "A cúpula do G20 terminou sem declaração final assinada por todos os membros; o Brasil rejeitou o texto divulgado pelo país anfitrião. O impasse girou em torno de tarifas comerciais e conflitos armados.\n\nNo Oriente Médio, novos ataques elevaram o preço do petróleo, e um ataque a uma base de paz da ONU deixou quatro militares mortos.",
+      "summary": "O fracasso do G20 em fechar um texto comum mostra o grupo dividido entre comércio e segurança, e enfraquece a coordenação diante dos conflitos.\n\nPara o Brasil, a recusa da declaração marca uma posição própria às vésperas de assumir negociações regionais; para o consumidor, o efeito mais rápido vem pelo preço dos combustíveis.",
       "keyPoints": [
         {
           "text": "Brasil rejeitou a declaração do G20 divulgada pelo anfitrião, alegando que o texto não refletia o consenso.",
@@ -535,12 +495,6 @@
           "sources": [
             "a8"
           ]
-        },
-        {
-          "text": "Eleição antecipada em país europeu levou coalizão conservadora ao governo, com promessa de endurecer regras migratórias.",
-          "sources": [
-            "a11"
-          ]
         }
       ],
       "timeline": [
@@ -552,31 +506,24 @@
           ]
         },
         {
-          "date": "2026-12-09",
-          "text": "Mais de 130 países assinam declaração sobre regras de guerra",
+          "date": "2026-12-06",
+          "text": "Tarifas comerciais dominam agenda de ministros do G20",
           "sources": [
-            "a8"
+            "a10"
           ]
         },
         {
-          "date": "2026-12-13",
-          "text": "Cúpula do G20 termina sem declaração conjunta",
+          "date": "2026-12-08",
+          "text": "ONU pede cessar-fogo imediato e acesso humanitário",
           "sources": [
-            "a5"
+            "a9"
           ]
         },
         {
-          "date": "2026-12-14",
-          "text": "Petróleo sobe após novos ataques no Oriente Médio",
+          "date": "2026-12-11",
+          "text": "Líderes europeus discutem fundo comum de defesa",
           "sources": [
-            "a4"
-          ]
-        },
-        {
-          "date": "2026-12-17",
-          "text": "Ataque mata quatro integrantes de missão de paz da ONU",
-          "sources": [
-            "a1"
+            "a6"
           ]
         }
       ],
