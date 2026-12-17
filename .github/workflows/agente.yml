@@ -45,6 +45,8 @@ jobs:
     permissions:
       pages: write
       id-token: write
+    outputs:
+      url: ${{ steps.deployment.outputs.page_url }}
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -58,3 +60,26 @@ jobs:
           path: site
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Abre um issue com o link do dia; o GitHub manda e-mail para quem segue o repositório.
+  avisar:
+    needs: deploy
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          URL: ${{ needs.deploy.outputs.url }}
+        run: |
+          gh issue list --state open --search "Resumo de in:title" --json number -q '.[].number' | xargs -r -n1 gh issue close
+          destaque=$(jq -r '.lead.title' site/briefing.json)
+          gh issue create --title "Resumo de $(TZ=America/Sao_Paulo date +%d/%m/%Y)" --body "**Destaque do dia:** $destaque
+
+          Leia o resumo completo: $URL
+
+          @${{ github.repository_owner }}"
