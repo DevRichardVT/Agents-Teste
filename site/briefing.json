@@ -1,24 +1,31 @@
 {
-  "generatedAt": "2026-12-26T16:49:25.433Z",
-  "windowStart": "2026-12-12",
-  "windowEnd": "2026-12-26",
+  "generatedAt": "2026-12-27T17:19:18.310Z",
+  "windowStart": "2026-12-13",
+  "windowEnd": "2026-12-27",
   "lead": {
-    "topicId": "saude-sociedade",
-    "title": "Senasp lança nova Matriz Curricular Nacional para integrar a formação dos profissionais de segurança pública",
-    "text": "Notícia repetida por 2 veículos nos últimos 14 dias.",
+    "topicId": "mundo",
+    "title": "Assembleia Geral da ONU aprova Catherine Pollard como secretária-geral interina",
+    "text": "Notícia repetida por 3 veículos nos últimos 14 dias.",
     "sources": [
-      "a23",
-      "a3",
-      "a6"
+      "a8",
+      "a6",
+      "a9"
     ]
   },
   "topics": [
     {
       "id": "economia-politica",
       "name": "Economia e política",
-      "headline": "Brasil se aproxima de nona maior economia do mundo no 3º tri; veja como está o ranking global",
-      "summary": "25 notícias de 7 veículos entre 15 e 25 de dezembro.",
+      "headline": "Avanços na estruturação da Política Nacional de Economia Criativa são marcos da gestão do Ministério da Cultura em 2026",
+      "summary": "25 notícias de 7 veículos entre 14 e 25 de dezembro.",
       "keyPoints": [
+        {
+          "text": "Avanços na estruturação da Política Nacional de Economia Criativa são marcos da gestão do Ministério da Cultura em 2026",
+          "sources": [
+            "a8",
+            "a22"
+          ]
+        },
         {
           "text": "Brasil se aproxima de nona maior economia do mundo no 3º tri; veja como está o ranking global",
           "sources": [
@@ -36,12 +43,6 @@
           "sources": [
             "a3"
           ]
-        },
-        {
-          "text": "Wellington Dias deixará ministério para ser líder do governo no Senado",
-          "sources": [
-            "a4"
-          ]
         }
       ],
       "timeline": [
@@ -49,7 +50,7 @@
           "date": "2026-12-20",
           "text": "Marco Rubio diz que mudança política em Cuba vai demorar",
           "sources": [
-            "a15"
+            "a14"
           ]
         },
         {
@@ -68,9 +69,9 @@
         },
         {
           "date": "2026-12-23",
-          "text": "Retrospectiva 2026: depois de altos e baixos, economia busca confiança",
+          "text": "Wellington Dias deixará ministério para ser líder do governo no Senado",
           "sources": [
-            "a5"
+            "a4"
           ]
         }
       ],
@@ -112,24 +113,24 @@
         },
         {
           "id": "a6",
-          "title": "Lula anuncia Rui Costa no Ministério de Minas e Energia",
-          "source": "Agência Brasil",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU2dtRkM3dW1sTUI0djE5YmlCMFNPSWFkQjV2eGVQZW5zU2FpbUhxYUotQVhJQm5pRGxsNG16dUM5VWY4ek1CU3ZOeFZEby00VDVNRFJuY01RWjVfLTJLZlFlQ2I0Z2NwUFoyNVpVYi10Zm1EdzhRRkc1bVRtS2hldTJTb19QeEhVQktXN0l3TXprSXhhbmVSWkkwMWNfU0hYek1fN3NrNUZ6a29JZzlDdzdmcw?oc=5",
-          "publishedAt": "2026-12-23T18:36:00.000Z"
-        },
-        {
-          "id": "a7",
           "title": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
           "source": "Agência Brasil",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdldBSHFpM09BbnIxTlhTVzRreVVtNmxJaGMzTWJUTVNVdzAwVnE2Yk9yZTlneEVOaHRtd0ZrMFQyWVdZMkhJUEdGVDZzdTk5TlRXRHRpcUJlTWRoZUxvUnV4aVFhRDVRR3dfenU5eTdYQ2g2ZWtWUWVPV0I0VHVtcEpYc1dDcjJ6RzRaYXBRcy1YWGhjeHlaOVJHcTgwU3RheVNKVUt0bGxPWnRTcG0xWGN3QjhpUQ?oc=5",
           "publishedAt": "2026-12-23T18:22:00.000Z"
         },
         {
-          "id": "a8",
+          "id": "a7",
           "title": "Planalto afirma que segurança para a posse de Lula está garantida",
           "source": "Agência Brasil",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS2pnTWVaZjRxX0RHZm5ZZlpMZXdRZVRqSnRSLW1oUWswa1VmZXhaU0w1SWEwRUF2ZUJzQWZLZmJaaHZfeGcyalY2dzI2czJXNVJwWjNKc1M5M0k5VjVRdXpUV3h1VTUtREhRVGdfUDFaeExLblFEQW41RHpFM1Y0ZHdGWlBtelNUNEQ0Q1Q4aHBMVEpQaXJLQlZyTkZ3T0owbjItcjl1VmxtaHZCdW5tQUZkOEtWMElQMjNnNm5UXzE?oc=5",
           "publishedAt": "2026-12-23T15:56:00.000Z"
+        },
+        {
+          "id": "a8",
+          "title": "Avanços na estruturação da Política Nacional de Economia Criativa são marcos da gestão do Ministério da Cultura em 2026",
+          "source": "www.gov.br",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPU0ZsLXZERXB3bG82czFvT05YWmpqR01sNWFIYWktVDdTNWRKXzJIT3pBQTNmNXpXeVlnTVdWM0lSamtfa25wSklpckRXTERKX3FfSGsxMkpOYVpRelQ3WlZCTFR2Ymd6N1RUR0UwUlJzOHhrZkdPTnRFWkFtVEdXYXlXRTMxOTRXczRtTmVXdHNSbGx2V3Zkc3FrVGlGelBfblRkM2E0c3prU1U0dDVQUjZKRHBCOUd5cGFuQ1pMMm5MVDlPUEtVOXNqSUtaSnMzVVF3VHlvRl9jRmtHdDJDYnBOam90UFNFOTh5Zmc3YWhTRFVncW1Pc28tY3VFUWRidFE?oc=5",
+          "publishedAt": "2026-12-22T17:21:00.000Z"
         },
         {
           "id": "a9",
@@ -168,262 +169,262 @@
         },
         {
           "id": "a14",
-          "title": "Governadores do Nordeste discutem recursos e crise climática com União",
-          "source": "Agência Brasil",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLUl0SmVVQ0FMRjNsSkJqMURMZHNManlDOEY0OE1JU0FSa3ZzSHh4RUlELVVCSDNIaDlEREROc2tWVDJOZ3pLck52MGRpUmFUUVB6ZnN2YXpQUGtLZ0lOLWs2VEtjLUJQZnRwUHl0N0EwVTFsR0tXSEcxV1BRWF9JUVRXelFscXlsdFBiaWdpRDJQT0RwYzNyTVRrRFpuNWlVZzFJSWNoQjI2czJDVHV2ZldwMUJQTW54aldFeFJFendGV3hE?oc=5",
-          "publishedAt": "2026-12-21T14:36:00.000Z"
-        },
-        {
-          "id": "a15",
           "title": "Marco Rubio diz que mudança política em Cuba vai demorar",
           "source": "Agência Brasil",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVF9KcEZQalVxSUxJdVI3NjZOZVd1Tllmdzk0R2EyZ0pDWVFBNTB6eWw4ZmVMRnhfRmY5WFlLZXNRLXc2cWx4TXhGOE9WZjUxRUxYdS16WjQ2OGpOREdldGIxc1B6bVBMNWVEYXRvT19kc2Z0OHZIV213bFBNWE9sNVUtNnl1ZnhpeFh5YWQ0RkJmVG9IWUhONjFmYkVKNnU2by1KOWFHNnBXc3dwS2FFdUd2Ymdmc3JmRGVJ?oc=5",
           "publishedAt": "2026-12-20T15:45:00.000Z"
         },
         {
-          "id": "a16",
-          "title": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo",
-          "source": "Agência Brasil",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcXJ1WFIxRXV1UEE0cmVwQXFxbkJoSGRuRlZHbC1PSGhCa2ZabHlRWU1JdjRPdldpa2plRXRUa2JVSFRQT0VBT3plZEwycnJ3cDgxZDBhUFJOamM5REJEWGlvcUtYdUFEdUtTZHBmbTBhZk5mOTBIRWhJRTh1N3AwaUVBcDFlME9lMHN3OHVaUV9ZbVplb0NyZWpPTEdTRW9KYkRrT1lMUlBRZWN3M1IwaWcwQWFtRnNNeDZuMVE0SXRWdnc?oc=5",
-          "publishedAt": "2026-12-19T21:20:00.000Z"
-        },
-        {
-          "id": "a17",
-          "title": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
-          "source": "Agência Brasil",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT3ZPcG5vYjRaRkp2VDhXWTdpQXBjRUxaYVVWMy1BcmYtQWkxcThoay11UWVjd2EyWW1jN1JYaE44OVBoellKb1FXeWo2MDhKVnJNMFJXVzVBZVpzdV9MQm9yTjdxcU8tUVNhOVBONW5kaGc4QnZPSjBZU3JqZnhpS2xqYlN1bXB4Tkd6OTVlSzdQa1RiUkw2Sk9QLVVVcXZrTGpOVng2SFhYVGg1RUI1VGR6QTBBcjY5aS12QnI3aUxvQQ?oc=5",
-          "publishedAt": "2026-12-19T15:05:00.000Z"
-        },
-        {
-          "id": "a18",
+          "id": "a15",
           "title": "A economia do Brasil está doente | Maílson da Nóbrega",
           "source": "VEJA",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSWJDZFJsbE1sTnlzQzFWQkdUQmduNFBuYy16cU1BdTdmemthUW9Fc0RtS1NrelRMaVdsSmVXazFva1NTOU5lcGVHUWpaZG1xV3JyRWFMRHhaYXR1TVFIUlFNcWZMWDFnSmhXWm9ISlVBMWhGVVgtRXNfd1pNM2NKZlFNS1NlMWdERkZEQ1p3?oc=5",
-          "publishedAt": "2026-12-19T11:00:46.000Z"
+          "publishedAt": "2026-12-19T08:00:00.000Z"
         },
         {
-          "id": "a19",
-          "title": "Governo lança projeto para ampliar cidadania digital em favelas",
+          "id": "a16",
+          "title": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
           "source": "Agência Brasil",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONm9ZMWd1d0M1YTVWRzhEekFYZzZSSHpreG05b3p5QlpJMEZvUEhQc1pVMktWYTU3ZVNkMGtTQ2R6R2hYMjVsSDBNYjI0TFQ3a2Zzd3pyM3dWbkRwcGd6QTVqZzR5N1p0MG1vS0xhc0ctb2dkTjBsMmtUa2g2dDVrRV9rZDBFRXMyZTMta0NROWpaRUtGcHlmTzREX2M3bXJJNXRyRXhCVlowdUtOalFOZEJ3TVRrRWF3VV9rY3VR?oc=5",
-          "publishedAt": "2026-12-18T23:23:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT3ZPcG5vYjRaRkp2VDhXWTdpQXBjRUxaYVVWMy1BcmYtQWkxcThoay11UWVjd2EyWW1jN1JYaE44OVBoellKb1FXeWo2MDhKVnJNMFJXVzVBZVpzdV9MQm9yTjdxcU8tUVNhOVBONW5kaGc4QnZPSjBZU3JqZnhpS2xqYlN1bXB4Tkd6OTVlSzdQa1RiUkw2Sk9QLVVVcXZrTGpOVng2SFhYVGg1RUI1VGR6QTBBcjY5aS12QnI3aUxvQQ?oc=5",
+          "publishedAt": "2026-12-19T08:00:00.000Z"
         },
         {
-          "id": "a20",
+          "id": "a17",
           "title": "Dívida Pública Federal pode alcançar até R$ 11,5 trilhões em 2027",
           "source": "Agência Brasil",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQmdQUE1oSDFRQ3lmQ1NETUxCUzVaZlItYUVEaXBWcFV2UEllby0yc19UNHEycU01TDdSX0RtWjJYU1J0ODIyeVFOekFTOWJEREN4THVRQ0JwS2NEUldaUThUQ2VXOVNOR3ZzZHBLSFlkOXdEY0h2QjhwNFdRVUxzSG9TQlIybE1fSXBUYTNuOWZSRFkxYzdIZDVPVG1lel90SXVmYkdaTW90dkotUExLOWo0MHp2enpMdmxQa3ZR?oc=5",
           "publishedAt": "2026-12-18T08:00:00.000Z"
         },
         {
-          "id": "a21",
+          "id": "a18",
+          "title": "Governo lança projeto para ampliar cidadania digital em favelas",
+          "source": "Agência Brasil",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONm9ZMWd1d0M1YTVWRzhEekFYZzZSSHpreG05b3p5QlpJMEZvUEhQc1pVMktWYTU3ZVNkMGtTQ2R6R2hYMjVsSDBNYjI0TFQ3a2Zzd3pyM3dWbkRwcGd6QTVqZzR5N1p0MG1vS0xhc0ctb2dkTjBsMmtUa2g2dDVrRV9rZDBFRXMyZTMta0NROWpaRUtGcHlmTzREX2M3bXJJNXRyRXhCVlowdUtOalFOZEJ3TVRrRWF3VV9rY3VR?oc=5",
+          "publishedAt": "2026-12-18T08:00:00.000Z"
+        },
+        {
+          "id": "a19",
           "title": "BC reduz de 1,4% para 0,7% previsão de crescimento do PIB em 2027",
           "source": "Agência Brasil",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDVXQnN1NzlJRzFraUJ4eXBReHEyUVdDZVBzUi0wc1FDb3Nuc0pNNm1zYTZmUDA4bGhLOGdpOHEyeVVsamVlYlJwaG8tSDhORlFlUk9JUjhKaG01VlVfcGF2YkJRZmVPUjZ2LU81Q2VWdEl2SHoyVExwUWdvUmZfSUkzaDMweHAzZzlDc256RWEzRmZuVXo4LUVicjlSUXhoNm1jT2NkMllUNjdOVE9yS1NpY21aNnRVblhR?oc=5",
           "publishedAt": "2026-12-17T08:00:00.000Z"
         },
         {
-          "id": "a22",
+          "id": "a20",
           "title": "Lula destaca papel das Forças Armadas na defesa da democracia",
           "source": "Agência Brasil",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRjVuOU1aX2QxRHdnYjhzMFFkTnRXZHJYMTZBVFByTjZCZjAyV0dYd21POXJVUmVqUEJQVFZfbTEwRWNNLTltdEJvZDl2ZkE5cm03SkRRMlduTHc3cUZxb2hVT05qS3k4VEFCMVh0NE5BRFRJQVB3cGxtV1lhTWRNdWxzS1QwZV9MZE92bHd6V05iNzdRQzJCdW9HYVV6a2FsRTI3ZzNaVEVtSFp6VHlqZ1JzN1o1c09vQWpz?oc=5",
           "publishedAt": "2026-12-17T08:00:00.000Z"
         },
         {
-          "id": "a23",
+          "id": "a21",
+          "title": "Governo anuncia Márcio Fernando Elias Rosa para ministro da Defesa",
+          "source": "Agência Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUkJKbUFybndVdFZ2MW5wNUVYQzV1SVRCWE5BcS1fTmhOamRyQW1uOTJnYmpBTjRLdWpsQ1F3MTR6NkUwaXIybmVmSjZ0V2c4OEhWYVhJZEhxazNsLS00VXp3SmdvUHY3T1BUaXZqeG5idWt0dTd3Y0dpYXJzWERSQWRSenpIbWFTWUg4VWJFSGVCRVJQRXJuQXoyMTdWYlpNWEtFbHpFdF85SmtuMG5xOFUxbHlQN0NFWVZBM0R0VHZwQQ?oc=5",
+          "publishedAt": "2026-12-17T08:00:00.000Z"
+        },
+        {
+          "id": "a22",
           "title": "Senado aprova política nacional de economia circular",
           "source": "Agência Brasil",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVkJQcXBuWUt1MU1jR3laX0JLVjRiMzdLN2pTVHdxanlsbGxiTEtoMmNKblJBcGF3eWtvRDVfR2V1bGR0bjBUM3djbFFxcHZNT0VIeWhoLUZtbVlTS3N1LW5KYjFJVG4zVlM0QW90ak1PTXk4WTJUN3E4UWRBNHNtQ3FEWExEVldJb0U1Wng1WHk0b1haRnVlVHpzcmN4ZUtjTDRKV19BVTV2aE5lVzQw?oc=5",
           "publishedAt": "2026-12-16T08:00:00.000Z"
         },
         {
-          "id": "a24",
-          "title": "Indicadores abrem 4º trimestre em queda e aproximam país da recessão",
-          "source": "UOL Economia",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXMyTS1IT1ZWdkNmZWNOdHZTVlpJOVFha1NrdEFKV0VGX1hZSnRLT2lkU00yejQtRU94NXE4T194aUVNOXhkMjYyVzdwdHUwSVR2c0FwOXpFdmFFa1FGV21MQmVkMkVUS3otT3ZTSkFJdWRMTmxWbTl2Qlk1ckNacGl5WHZUbVJHRTg5QjlJRTFURkk?oc=5",
-          "publishedAt": "2026-12-15T08:00:00.000Z"
-        },
-        {
-          "id": "a25",
+          "id": "a23",
           "title": "PIB do Brasil deve crescer 0,5% em 2027, projeta CNI",
           "source": "Agência Brasil",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVpYX011LUZmSTBuOUdqRDc1LXNicmpkX1JBTVFvWk1TZ2lWR2pEUXR5VzNQUDQ1Qm1pa2FMNnpMSXowSlNaQ1dCMm1XU1F4OWdRNWdRczFhOGROX2FoZ0JpZDlYWENPeTkzVHYwZTAyMlYtOHpURy15WW1lRC00TXY2V2oyV0MxVzhlTEdqcDd3S1Y0dVItUjhrWndBajlNQXExVjhCa3h1dG8?oc=5",
           "publishedAt": "2026-12-15T08:00:00.000Z"
+        },
+        {
+          "id": "a24",
+          "title": "Mercado financeiro eleva previsão da inflação para 5,2% este ano",
+          "source": "Agência Brasil",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUcxamN2MXZud1Fkb256c05lS3ZsVFFpSDE0dDg3b0RPNF90QjdmR3gzQjlBQWlmaFR1YnBvY1BlbmRQQzYtQkFhQlQyT3hoMXVQand2Sm1HTkRSbUxSUm5rdUhJQUhITnlTb1VSRHYxVGlJNmcwX1hVX19UenBZN2oxRjdvdWpIUDJlaThBRFU3LWpNNGJTejU1R0Q4bzZQb01jcE9nRmprLUxpN1BEUVAwS3NudjN4eENtUw?oc=5",
+          "publishedAt": "2026-12-14T08:00:00.000Z"
+        },
+        {
+          "id": "a25",
+          "title": "Ajuste fiscal eleva previsão de receitas no Orçamento em R$ 15,1 bi",
+          "source": "Agência Brasil",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUTlDZnNUT3JOWXpQTzg1anBHc1dCaGg3ZXVRN01IbmJEYkNTUWVyaktsbXJoU2FZdzExZF9SY1N0QmdoRmhJQ3ZhYjJ1TFY2UmxHN25JandlWXNPZmFUM21OR3RaNXd4SzNiMGtXMl9ZcjdsbGFmQlhfazc1NTE0NXYzMWJSaUhlaGI0cE0tU00wNkM0VGVRWU4tUlBWMHpVVWF3SHRyMm9kN1VGV1ZFY2xzbUxWV1FiRU1RV2gwbTk?oc=5",
+          "publishedAt": "2026-12-14T08:00:00.000Z"
         }
       ]
     },
     {
       "id": "saude-sociedade",
       "name": "Saúde e sociedade",
-      "headline": "Senasp lança nova Matriz Curricular Nacional para integrar a formação dos profissionais de segurança pública",
-      "summary": "25 notícias de 9 veículos entre 14 e 24 de dezembro.",
+      "headline": "Escola Nacional de Segurança Pública abre inscrições para curso de investigação de incêndios florestais",
+      "summary": "25 notícias de 11 veículos entre 14 e 27 de dezembro.",
       "keyPoints": [
         {
-          "text": "Senasp lança nova Matriz Curricular Nacional para integrar a formação dos profissionais de segurança pública",
+          "text": "Escola Nacional de Segurança Pública abre inscrições para curso de investigação de incêndios florestais",
           "sources": [
-            "a23",
-            "a3",
-            "a6"
+            "a4",
+            "a7",
+            "a11"
           ]
         },
         {
           "text": "Covid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano",
           "sources": [
-            "a1",
-            "a7",
+            "a2",
+            "a8",
             "a16"
           ]
         },
         {
           "text": "Ministério da Saúde entrega 641 veículos para ampliar acesso ao SUS em 25 estados",
           "sources": [
-            "a14",
+            "a15",
             "a24"
           ]
         },
         {
-          "text": "STJ vai colaborar com futuro Ministério da Segurança Pública e enviará sugestões",
+          "text": "Postos de saúde funcionam neste sábado e domingo (19 e 20/12) com testagem para Mpox, vacinação e entrega de medicamentos",
           "sources": [
-            "a22",
-            "a25"
+            "a17",
+            "a16"
           ]
         }
       ],
       "timeline": [
         {
-          "date": "2026-12-19",
-          "text": "Saiba como fica o atendimento na Saúde durante o recesso de fim de ano",
+          "date": "2026-12-14",
+          "text": "'A gente está disposto a cooperar', diz Tarcísio ao elogiar novo Ministério da Segurança Pública de Lula",
           "sources": [
-            "a13"
+            "a25"
           ]
         },
         {
-          "date": "2026-12-21",
-          "text": "Jorge Seif destaca projetos nas áreas de saúde e segurança pública",
+          "date": "2026-12-16",
+          "text": "STJ vai colaborar com futuro Ministério da Segurança Pública e enviará sugestões",
           "sources": [
-            "a12"
-          ]
-        },
-        {
-          "date": "2026-12-22",
-          "text": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões — Ministério da Saúde",
-          "sources": [
-            "a5"
+            "a23"
           ]
         },
         {
           "date": "2026-12-23",
           "text": "Governo reúne forças do Sistema Integrado de Segurança Pública para alinhar estratégias do quinto ciclo da Operação Integração",
           "sources": [
-            "a2"
+            "a3"
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "text": "Jerônimo Rodrigues anuncia permanência da cúpula da Segurança Pública da Bahia na próxima gestão",
+          "sources": [
+            "a1"
           ]
         }
       ],
       "articles": [
         {
           "id": "a1",
+          "title": "Jerônimo Rodrigues anuncia permanência da cúpula da Segurança Pública da Bahia na próxima gestão",
+          "source": "ba.gov.br",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVS1JVU1BLV9aM291d3ktWEV6Z2c0VnRoQWVtcUR5Mjl0eFdFaFg5VHVBVzVYX3dTOThGMWpQY0NWN3pTaHZjYTc0S01aRF9UakhmazJzRG9USTZjYTFpSmxMQXZiWW5QSTM4QmxTN1huVlVfSnpjb1NVSHdldjV3WnViQVZlMmlzZDMyYklPLUM1X1hHb0I3dVN6Y19LLUdqcXQ3SGloVHhDTUZRUGx5TEwtWUZkV3g4c296NkFIYjI4RmNxMzREUE5n?oc=5",
+          "publishedAt": "2026-12-27T11:48:43.000Z"
+        },
+        {
+          "id": "a2",
           "title": "Covid-19: Ministério da Saúde alerta para importância da vacinação antes das festas de fim de ano",
           "source": "Governo Federal",
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVm9KdFBlTlk3YlUwV19lNmw2QmF0X0x6aDRfTzR2R0YwTWxxeVBlT3VCdExaYW1DUHh4REhXbXpBQlVFOFpnVWFRSGVURDZJZ2dHTGtiQXdNak9BRnJuUkxlNHFIdm93eUZ1VmQ2R2lIemhaMFZ4aE1jNVA4MGhXbGFDYS1RZEhwUWdzZFp3bUE3djVNbHFBbUxwYzRTRkwwTkd6WEJiT3c4UTFpVGdyUGJ2eE1Bb1pLa1p5aVduYzFpOUxQLV8yS093SXhtYjh0b1Z1am5tVDhtY1VJOElxLTdKcUpsWExYbWRWUVNldTk?oc=5",
           "publishedAt": "2026-12-24T12:51:00.000Z"
         },
         {
-          "id": "a2",
+          "id": "a3",
           "title": "Governo reúne forças do Sistema Integrado de Segurança Pública para alinhar estratégias do quinto ciclo da Operação Integração",
           "source": "Agência de Notícias do Acre",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmpOSTRsdjUwNFFoM0VFNTVjd2RzN1NvN0czRkNINF9JTktCODRSVThpdXh2VWVjczVoUU51MnJBbFVvMEQxbDRvdmYxS0Qxd3c0eDgyZXZTdEVQNk9mMklaQmpDb01IbndaRWdnOFlrWUZfa1JWVGt1d0htQkdUVVh6bG5YcnlwX0dzVDFSVHI4X09PUDlaek5FaGh2aDJpbWg3RktYYjBIQzhJX204WjV1SnN1Q19QS3UzNVVfYUYxa0xfOFpBOThCaWRwVExfZVhGY1NzMFFuMG5oYmdzMXdzMzUxMDdC?oc=5",
           "publishedAt": "2026-12-23T20:02:43.000Z"
         },
         {
-          "id": "a3",
+          "id": "a4",
           "title": "Escola Nacional de Segurança Pública abre inscrições para curso de investigação de incêndios florestais",
           "source": "Governo Federal",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS2xsWnRVS2xNcElwUGJFMThGOHJDODdVTkw2al9jMUxTRG9vYVlYek5WX2Z3eHBKZDgxWUZPSTFoYzNWMzhNblhYRUZ2M0hWbmNwV0x4enRNbjZ2eVJhdWxiQ2lWYk9EU3JrRmI0Q2tkS3F2SEdXcHQ5VW1wVGFBd2k0MUlwb3N6S2NNN2J6ZTVEVHhwZFFCSkRkbDdYejV2QTV3TFh5WnZqa3ZYUEhBUXRCdVJJV2xwMDhubE1ySkRnWU5VdFMzdEpmaks3SlJxVUVEYWRFOTVrc2tIVzFBZVgyaw?oc=5",
           "publishedAt": "2026-12-23T19:20:00.000Z"
         },
         {
-          "id": "a4",
+          "id": "a5",
           "title": "Ministérios da Justiça e da Segurança Pública ampliam parceria com Uber para localizar crianças desaparecidas",
           "source": "Governo Federal",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeVlfR29vbng0TzU1LUQ1S2g5V1RrelY4aExuaHVCbUk2OHFoSU1FM3VLUl9UX3JGclpOTUtqZEsyb190dUdQb1BpV3lqRkRVUDRoNzRQN1hFLUs4b3lVY3hlNTZMa3lGZldreUd1Y0oyRl9sZTJBOHpTX1B0Um93R2pZZU9WRU9EYVh2eFFnSmZFUmJsTlVURlQtekFvMHBUUlRCT01raS1YeG8zUmNLWEMtUl90Sjl2UTJTLVJzLUI0OExkUVdEc1NDbWtDTmliVlpKT0xjRFE3XzloNDNuOE03Y0NLSVlTTURv?oc=5",
           "publishedAt": "2026-12-23T17:14:24.000Z"
         },
         {
-          "id": "a5",
+          "id": "a6",
           "title": "Saúde terá o maior orçamento da história em 2027: R$ 299,6 bilhões — Ministério da Saúde",
           "source": "Governo Federal",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTnpTcUF1b1lvNVNrMkFkbVZBem1XMW5lYzFHN3FZdHd3MzRGMUctOFAzOWRfU1lIeDl6QnM2R2dMRnRteV9zMTdJNVhKRTRJMlljdnN1eTFwNThuRWczcnUzT2xGM3JiUWZxcUNEdEVFdmdSRHdPUDVBWU9xbGp6czhvY3NoUC1hTUcxV0JWM2JpN2FQTWtVVXI5MHU2RlZvNFpaZm15bHZncmlPalRvbGNUMjVYRVUzenVKUXlGRmNqOTc1bkE?oc=5",
           "publishedAt": "2026-12-22T22:26:00.000Z"
         },
         {
-          "id": "a6",
+          "id": "a7",
           "title": "Pesquisa nacional sobre qualidade de vida dos profissionais de segurança pública é divulgada nesta terça-feira (22)",
           "source": "Governo Federal",
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbGFES0ViS2E1VmdqcVFrYlRuTC1OWnBMdXdnZFJYbTdRWmNSak50bEMySDN3TlB3aTBHUVFJNXdSSl9NbFlOdG1RcUhtMmY4TnpWNVhjX0tTc0RlSzg2ekI4V2FLWkE1SWYwdlNKRXRsZnYxdDF6enBySVBRcXJRQUN5RzhEYzN5LXZqYWRySjJMNGFjbHd3em5BMGx1Sm56UnhzR3haUUZ2aE5TS1lqZHU4bDZZbzlwQjhibW8wTlhNLVFKSVhUWDVFS2pjVnVxY3Z6dDZkQm1qeHFLelE4dkgzbmtZSm5CNnhLdnZ1eUQ?oc=5",
           "publishedAt": "2026-12-22T21:50:00.000Z"
         },
         {
-          "id": "a7",
+          "id": "a8",
           "title": "Mpox: Ministério da Saúde reforça prevenção e assistência para festas de fim de ano e Carnaval",
           "source": "Governo Federal",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQckJmMzNmVmY2ZkxCZFAyamIzcVg3V0gyTVFvWVdUWkhWZko1WENhSDBRb0Y2RzRZWjBCSTZGT1RfTnZVYm1PVnEtYW9jNTR5SG1YelNWZ3pia0wxTWJWbWVkd1pyQXg3ekNiaWhfdy02Z3EtV0RUN0lsc1ZpamdybzRsM3RQbElSdjJfYmZwWDJNRUlmTXVKWFlOalc4b0g5RVhkR0RuU0toTnNUY2g1b3NPc2lzUVU1d0JGVkQyeVFlcTluWS01c3FvRWJOY1NqMzNsRjEwTFFEcDZEZHVadHhpVjBrSlJRM2J0QQ?oc=5",
           "publishedAt": "2026-12-22T18:13:00.000Z"
         },
         {
-          "id": "a8",
+          "id": "a9",
           "title": "Investimentos em operações integradas de segurança pública alcançam recorde histórico",
           "source": "Agência Gov",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNcktGcFpfa1FpNmw3QW04TzBHR3lhZ3JBd0d1SmIyTmlyNmdpMktyc3dUcDRzSUFBUHVxWmhhVThfRWRSSWZTOG9VSVlDNEROUURYcTZzdmlGSTRWRktGS19wQlpfcWYyODRrY1pJcHNxWjVIR3pFSlRMSUltVHZ3c2FTNnZnOW5XdnJZanZ6TllSdTIyVW94YWltV01qd1h3XzlYSWRBMV9aTHR2NHhzSlZhTTdfRXplaTI2WDRaSmcwNE1Za1RoT0JwX3B6Z1RBM3dFWUEzQUNzZFNOVnZIOW9sZkFkRnVsSWtHbXY1M0s0VnB2cUpRdjljNGlFcVU?oc=5",
           "publishedAt": "2026-12-22T12:57:00.000Z"
         },
         {
-          "id": "a9",
+          "id": "a10",
           "title": "Prefeitura do Rio lança plano municipal de segurança pública",
           "source": "Agência Brasil",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQkRnSGN6SjlURjAxcWtzTEpxS3VIalNtb2tYU2stNkpkSTZVUk9vVU9SdE8wazF0ZldrdFl2NFE3emtIVTFjbTNSUTRSZnh0QW9sZ3ctTUFsOHZwUGpGdnU3dC14ajNjM1dSRFN4YlVvRVFESXJ5S1UxbDlpM2UwWXdZaGN3WENwSzdOaTVtRkVXWU8wRVJjWHA0a3JKOXBBUGRkaUpFVkdaWDVhRldIVlRNcEtXUQ?oc=5",
           "publishedAt": "2026-12-22T11:02:00.000Z"
         },
         {
-          "id": "a10",
+          "id": "a11",
           "title": "Escola Nacional de Segurança Pública oferece pós-graduação sobre inteligência no enfrentamento ao crime organizado",
           "source": "Governo Federal",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOY1puS1VUOXRXSjdqTnBRaEY5TWp2YmJBRlRzSVVIcHdmUXVIX1R4QVZaSnk0NDRBM3hfcGp2T1phWGV1LTZSaEZkcXM1aTJaaUkzZTNGMXVNWV85UXBVT3NaVG5hSkZ1R3R1V2JyR21nT2dpX3N1ZDhpUW5Fa2ZkQXhVQ2VNNzQ4VmJVVDNIWmVaeUdlVFlTU0hidTBVTmVLMFdHNk1nRXotNnZkSHM4TGloaVlyV0VLb09wQ2xMSWVCT3BnN3lUVXllb0RJaldEaktTVnE4LU1Nc01fQVBTUDZ3R0NTRmMtMkQ3RXBGcTczUQ?oc=5",
           "publishedAt": "2026-12-21T21:43:23.000Z"
         },
         {
-          "id": "a11",
+          "id": "a12",
           "title": "Curso de Mediação de Conflitos para profissionais da segurança pública aborda comunicação não violenta",
           "source": "Governo Federal",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQVFVUjY5TnR4Y20wZUFJcGE0ZnJkdlpSU1ExR2ZxRUhJanM3MDI1ZHNxZUtGN0dhMzlxaHVwRWpnWldDazY3VjBycm13aWh4ZzlIWl84VGJLS0d1VHFwekxDWkhGaXg1dGFaRWduTGFUY0EzRThnWUpPbmhYczZpNkwtVW5WY3BMR0hGVEstQ1pkTlBDdTl4MzhiTmZEVk92a0s3RXBRcU5zQ2hERTJzY09VMlZhRmM4czlZNmJZRG5sWkNRbHpzNGIzT3JDQVZUTnNNUE44d0FzMDF0NHFOd1B3?oc=5",
           "publishedAt": "2026-12-21T20:09:55.000Z"
         },
         {
-          "id": "a12",
+          "id": "a13",
           "title": "Jorge Seif destaca projetos nas áreas de saúde e segurança pública",
           "source": "Senado Federal",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVhDZnA2OHZTMkVvWTczVkRVSTlvaXNKdEpocEQ4a1RvbTNaMU5QaGJENHg5MTBMTkJEZEJjWE56ZVlScWxta1ZDVHh5SWlTemlGYVFSYWNWOF9CLWxuWS00cFNLR0NYRVhMM0Q3OE1TaDBLVmFfVmpRSUdfcHlaSTAtNkJJSTdwNUtCdERIU2F5NnRwYmhLd0pPMkVhN2NRMmtsYlBNZWgwS3Q2Y3dBVFJMVkJkTUktemJhajM2aHc?oc=5",
           "publishedAt": "2026-12-21T19:49:26.000Z"
         },
         {
-          "id": "a13",
+          "id": "a14",
           "title": "Saiba como fica o atendimento na Saúde durante o recesso de fim de ano",
           "source": "Prefeitura de Curitiba",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWJhQzRqeUNzbGp1SUtpZlFWRzFoN2lVVm44X241QUpIeWtCNkRxdjBVMDBFaFlGblkyc1N2a0VhU1JHUTVpWnUwbllfU2c4THAzekxZN3V6RXBhMGVXbHc1OUFiMUJwcW5nRmNwMVpLZlFHV2dLNzZobS1VeTJCVU1OZ2FDSXlWQlpOc1ZDeDlQbmJPRnpicVJxMmVKV2hhaUJ1X1g3Z1JVWjh3a1JCdDd3ZHQwXzQ?oc=5",
-          "publishedAt": "2026-12-19T20:30:00.000Z"
+          "publishedAt": "2026-12-19T08:00:00.000Z"
         },
         {
-          "id": "a14",
+          "id": "a15",
           "title": "Ministério da Saúde entrega 641 veículos para ampliar acesso ao SUS em 25 estados",
           "source": "Governo Federal",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMHQ4aFlqM2VsdTBYdXd2QVZDZlU0YmRVa3JWMHNEV0xnNnFYMVRJYWZpNGxuNG85alJlVEpkcklpbV9LbDV0US1tb3NLUUVIN3RVSlpNN2M1eFJEMDc5ZnFhS19MN1poN2JhcWpDSTVtM2dZWEpoVXBhOXUwU0FSQmF1R0lOVHhXMnVMd01NbFloU0RfWjZ1enFCcFZMWi03dVBXUXVOcExWbElfWW9ZbnZhY3F2eFRGazAwdno1ek1SYUZuczdlRDk4bzdkZl9yUkNVdUdfU0VyS2NY?oc=5",
           "publishedAt": "2026-12-18T21:53:59.000Z"
-        },
-        {
-          "id": "a15",
-          "title": "SUS passa a ter uma estratégia nacional para a formação de doulas em todo o território nacional",
-          "source": "Governo Federal",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDEyX01QUXkzNEk4bzVJZEZZZ2ctaTY1ZG9XMGpRMmxqUGxQUC1wUDc4QmtBeGNkQ0M1YkREdDZaaXN2WmdqaTYyV2diaFhHdnZXVzBrdUxIWDlYR09UbXZiUWh5WmNWRUdjSmxnMXRINldnbERVai1pZWV4SlpVdTRQc1ktdjI1a2pYazJqbHFzQ19UUTlwTzc5WXRGZi1WcWp2a2d3SkM1VldSZEx4d2VaRlAteHFoT2JpdExmNHlMa1NpY2pFQnpNUHFKbGpUVTlROXFIS1czTDg5bVVrR1FyaU1jNzBabl81YWNPbw?oc=5",
-          "publishedAt": "2026-12-18T19:24:00.000Z"
         },
         {
           "id": "a16",
@@ -434,51 +435,51 @@
         },
         {
           "id": "a17",
+          "title": "Postos de saúde funcionam neste sábado e domingo (19 e 20/12) com testagem para Mpox, vacinação e entrega de medicamentos",
+          "source": "Prefeitura de Fortaleza",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUi1xNVZfTTluQTdaT3RaMm5hSXh3ZXNSMndoRUhVdDV6enB4LTZNRjFTSUUxcWRjY01sb2lwaFFnZzFlSTNVcWZJMTZkbm81RjFya25mTWhPR29XX0liWEl3OV96WGZFeXkwbDktSEM1Nm1Pa0pydUhROGJIcU9HSDZ1NUVRTFhaSmNYdzVUMXljaXB4TUt1SzFxRXZxOXAwa1RPWkpwM0dYcGRvWDFBbEMtSllwd3BnWmpaXzVrREsycXg4emVGeHg2WDc4YXBXUVl6M2lnamxOc2lVM1oydjdBZDdwQzU1SWFXWXNudzk?oc=5",
+          "publishedAt": "2026-12-18T08:00:00.000Z"
+        },
+        {
+          "id": "a18",
           "title": "Boletim médico informa que estado de saúde de Sarney é estável",
           "source": "Agência Brasil",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR2wzSUtsWkFva0tyaHo3a1docVc1WEZOOEZlVXZRTm5hUVlSemt6Nm55ZGpRYklkaFFrWXBRQWo4cFBIcW5MZGs3ZVhzdzk1SFZuTzdONTd6c2ZqLUt3Wm8zcE1UeVRhNVhhTTZzYkl0ckdBWDdIalMwU2w2WUhkSjhiR1Z3Qm42TW1fUWJFaERsVzY0NVA4S3NsNVN4bXVUbDZzc2JwMWdkZmRfSUFyTGtyZE5BZzhfOF9Geg?oc=5",
           "publishedAt": "2026-12-18T08:00:00.000Z"
         },
         {
-          "id": "a18",
-          "title": "Presidente Lula confirma Alexandre Padilha no comando do Ministério da Saúde no próximo mandato",
+          "id": "a19",
+          "title": "SUS passa a ter uma estratégia nacional para a formação de doulas em todo o território nacional",
           "source": "Governo Federal",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdW1qdXBacS1OYUFZNERqWkVwRGdyX1F3VUhFTFhreWVjMTZFaWE0S1M4UnM4RFB0THNJLURzeEVnU0NFbUl2Y0hxSmdWdExnWHRRUTdtWF9YVG9pWHNJVkNVb2NOcWtycy1HSGJTVzFtRUVhNFR4aTY5YzNsYURzOWVtWGNhTlFBbkhVdVozNjBpTVBFZWk2MjJycENLSXNQMmNLZko0cGV6bmduYWVXX1hieXV2RTJEdkx3MnVseTBzQm83N2Y3OTFCSXdBekhBRnBwUmxDOWRrdDhBbkM2QjkzbmZRQXFBWUJtbmNZZw?oc=5",
-          "publishedAt": "2026-12-17T08:00:00.000Z"
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxONDEyX01QUXkzNEk4bzVJZEZZZ2ctaTY1ZG9XMGpRMmxqUGxQUC1wUDc4QmtBeGNkQ0M1YkREdDZaaXN2WmdqaTYyV2diaFhHdnZXVzBrdUxIWDlYR09UbXZiUWh5WmNWRUdjSmxnMXRINldnbERVai1pZWV4SlpVdTRQc1ktdjI1a2pYazJqbHFzQ19UUTlwTzc5WXRGZi1WcWp2a2d3SkM1VldSZEx4d2VaRlAteHFoT2JpdExmNHlMa1NpY2pFQnpNUHFKbGpUVTlROXFIS1czTDg5bVVrR1FyaU1jNzBabl81YWNPbw?oc=5",
+          "publishedAt": "2026-12-18T08:00:00.000Z"
         },
         {
-          "id": "a19",
+          "id": "a20",
           "title": "Mpox: Ministério da Saúde inicia distribuição das 25 mil novas doses da vacina e solicita mais 127 mil ao fundo da Organização Pan-Americana da Saúde",
           "source": "Governo Federal",
           "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZjBJMzk3X3IyQV93NGtNdEM0N2lYRi1BaF9HWE5pbUNvQVhQWUc0clVoYzVqZHdtUFc4X3BXV3VLenR0ODN0S2wtTEV5OENPYjloSk16T241ZlVkeFdma19mcTdDek04YUlUZ2JNbDB4Nlpnd0RTMzhqWFBhMjhQRlBYclFuTnN3ZVBHWi1PT0pqVXhaWVNkMWRFLXNxYnBmQndic1RVZ09ybUZsQkxiUDZpQ0RBS19xSEdnWTNaTUl1djdHX05zUnNCU0J2dTE1RVRpb29yV19SazY1QkF1SUNVYjFGQVNoeTUtbzhFSVNvUDdIQjN1bGRRc1NOeUZuSVhDVWE1UWdGRHo1TnJWSmlEY0JScXNjb2dMTGRKU1hDX0tHZ2N0MTE3aEFSR2RLWlZ6b19R?oc=5",
           "publishedAt": "2026-12-17T08:00:00.000Z"
         },
         {
-          "id": "a20",
-          "title": "Redução dos casos de malária aproxima Brasil da meta de eliminação — Ministério da Saúde",
+          "id": "a21",
+          "title": "Presidente Lula confirma Alexandre Padilha no comando do Ministério da Saúde no próximo mandato",
           "source": "Governo Federal",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTJoR2FqRTEtRXRSLVMtZGI5QUtsQm43cWY2RkpLQXUtaTVKcExPWUpZd1E1cDUwNlBWQnZWa2xSdmVDRndzYjdNbVg4OF80clpCQ2tfNFFGRnpLMEpZUGx5Vmk4QzRzYm9Rd2h4ejB4MGhXQ25pbDhIVXBmVmNtdFZkS3dmT2hXeVFfS2VQcW0yaVIyTDdBcTVLYlA2ZThZV0dPTVJKVlZiczlxOXlSQUFncWk0aTRLSjNWYVdEX0tjdHkwTXNHbA?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdW1qdXBacS1OYUFZNERqWkVwRGdyX1F3VUhFTFhreWVjMTZFaWE0S1M4UnM4RFB0THNJLURzeEVnU0NFbUl2Y0hxSmdWdExnWHRRUTdtWF9YVG9pWHNJVkNVb2NOcWtycy1HSGJTVzFtRUVhNFR4aTY5YzNsYURzOWVtWGNhTlFBbkhVdVozNjBpTVBFZWk2MjJycENLSXNQMmNLZko0cGV6bmduYWVXX1hieXV2RTJEdkx3MnVseTBzQm83N2Y3OTFCSXdBekhBRnBwUmxDOWRrdDhBbkM2QjkzbmZRQXFBWUJtbmNZZw?oc=5",
           "publishedAt": "2026-12-17T08:00:00.000Z"
         },
         {
-          "id": "a21",
+          "id": "a22",
           "title": "Ministério da Saúde firma acordo para desenvolver receituário acessível a usuários do SUS",
           "source": "Governo Federal",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNU1iM1M0NW5NS3JBZE1rck1fWG5pUm5iMmNOdjhKWHBRUGVrOW50T2lXNk1DSmhKNDVkNUc0RndZTmJFckQ1TFZFOE52dnRCN3ZJLVZoVFI5UTRRRTBKeTRDb3ROTlVFYW8tb3RrTEJ5NkJYR0NTcWlXV2kwbWhJYkQ1MXU1QWsyNXl4b0l3SFphZEhVeExFeXRqNjRSM0hIWk1UcndkUmRNbVR4dzFMMkxlaWZDU3pSQlp0VDZvMUdjMjRDODFkdC1yUHczTFFXVXBtRmNRck1kejRmM3NsM2JjUWJ0Z0pqMktTcEdiZkp3WkdBNUE0aXFB?oc=5",
           "publishedAt": "2026-12-16T20:32:00.000Z"
         },
         {
-          "id": "a22",
+          "id": "a23",
           "title": "STJ vai colaborar com futuro Ministério da Segurança Pública e enviará sugestões",
           "source": "Superior Tribunal de Justiça",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPVHJSUUUxTUdUVlEyQS1xZGtlU3JUTk9SdnY5OGhoN2FaMFlIb3dfMk9ZQWJvMFl3d0hNYTFsTlYyTTN1RExzd21BdnV0MUR0M0hDSFhWY29GQWZsZklZZnFiS0RYc0VlZ2ZWVW1rRmJlME15S1RoRWVvTG83emlNVFNhMWw4WXB5T2JuYWVzdC1fV0V5S0RKSmpldUFneHZEQi02eG8wVkJjS3plMGx6bzFMS1I1NXhLMWtXak5rLU9Db2xZZy1qMElFNkVfbUJxQ1VQUkh5cTZpYjAzc1RTUnE4Q1hFZ2xUc1NzQ0NYUzdUdjZ3azBEeQ?oc=5",
-          "publishedAt": "2026-12-16T08:00:00.000Z"
-        },
-        {
-          "id": "a23",
-          "title": "Senasp lança nova Matriz Curricular Nacional para integrar a formação dos profissionais de segurança pública",
-          "source": "Governo Federal",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObVdZWFV5Uml6ZUtaWmRRMkNmSjhHQlczby1ZaVFWRTNIbGhaRG5CSlJ6OG1lWXBRbmxWUk9NdmZoUkpYUGM3a3gtcVpXWUxCT0JkN2FnX1cxNmFSMEdKX0lnYU9WS1Y3TGVLNUQzbTVIUVZkdWEtWlF1Tnh6NUF5dHBlR3FJZGZWTjRneHpoX1NlekZIWEltdWRsdlFJVUJCZGJjdGVFTjdoU2VxVW9LR3l0cVh3anNLWjBjWno0bmdHdGQ3UXYyY2taaTRfbVBGLVZOcENHMGtvWUYtYkVEbElob045cDRmTHc?oc=5",
           "publishedAt": "2026-12-16T08:00:00.000Z"
         },
         {
@@ -500,45 +501,40 @@
     {
       "id": "cultura-tv-esportes",
       "name": "Cultura, TV e esportes",
-      "headline": "Resumo de Quem Ama Cuida: Próximo capítulo da novela, sábado, 26 de dezembro",
-      "summary": "25 notícias de 18 veículos entre 14 e 26 de dezembro.",
+      "headline": "Resumo de Quem Ama Cuida: Próximo capítulo da novela, segunda, 28 de dezembro",
+      "summary": "25 notícias de 19 veículos entre 14 e 26 de dezembro.",
       "keyPoints": [
         {
-          "text": "Resumo de Quem Ama Cuida: Próximo capítulo da novela, sábado, 26 de dezembro",
+          "text": "Resumo de Quem Ama Cuida: Próximo capítulo da novela, segunda, 28 de dezembro",
           "sources": [
-            "a3",
-            "a7",
-            "a20"
+            "a1",
+            "a2",
+            "a25"
+          ]
+        },
+        {
+          "text": "Avenida Brasil 2: primeiro trailer da novela mostra Carminha se reaproximando da família de Tufão",
+          "sources": [
+            "a4",
+            "a5"
+          ]
+        },
+        {
+          "text": "Escult oferece curso gratuito de sonorização para profissionais da cultura — Ministério da Cultura",
+          "sources": [
+            "a9",
+            "a13"
           ]
         },
         {
           "text": "Quem é Marcelo Sant'Ana, novo executivo de futebol do Fortaleza? Veja",
           "sources": [
-            "a14",
-            "a18"
-          ]
-        },
-        {
-          "text": "Balanço 2026: Do futebol à bocha, Esporte de Jundiaí atende 10 mil pessoas em 26 diferentes modalidades",
-          "sources": [
-            "a1"
-          ]
-        },
-        {
-          "text": "Avenida Brasil 2: web vai à loucura com trailer da novela",
-          "sources": [
-            "a2"
+            "a15",
+            "a20"
           ]
         }
       ],
       "timeline": [
-        {
-          "date": "2026-12-21",
-          "text": "Projeto que cria Política Nacional Mais Cultura nas Escolas vai à sanção",
-          "sources": [
-            "a13"
-          ]
-        },
         {
           "date": "2026-12-22",
           "text": "Registro conquista títulos regionais e chega à fase estadual de futebol sub-13",
@@ -550,66 +546,73 @@
           "date": "2026-12-23",
           "text": "Cinema do Dragão encerra o ano com sessão especial de “FOLHAS DE OUTONO” e filmes cearenses em cartaz",
           "sources": [
-            "a5"
+            "a7"
           ]
         },
         {
           "date": "2026-12-24",
           "text": "Vai passar novela no Natal? Veja programação dos dias 24 e 25 de dezembro",
           "sources": [
-            "a4"
+            "a6"
+          ]
+        },
+        {
+          "date": "2026-12-26",
+          "text": "Balanço 2026: Do futebol à bocha, Esporte de Jundiaí atende 10 mil pessoas em 26 diferentes modalidades",
+          "sources": [
+            "a3"
           ]
         }
       ],
       "articles": [
         {
           "id": "a1",
+          "title": "Resumo de Quem Ama Cuida: Próximo capítulo da novela, segunda, 28 de dezembro",
+          "source": "Notícias da TV",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOelhIc05lVUliaXpCaS10R0tNRHgxejlZZnNVSE9WbVM3TWQ3RlJsV3hIcFo5TVZPb3Qya0tTVHZVZWt5YU9nM19jV3l3X3FXODZ2YXNVSklOYUxSUHM4bkhGdGl0c21FcXk3ZXRNc0RpVjBBemtraGp6U0lWNklzTXRFREo2N1Juc1lSRVlXZ2dBN0R4RXZOY1RfM2F0ZTZ4eEVIeWYyMkRzWHBVWFdqamtkRGYwcjBzdERITUdOYWhNZnVYU19xQ9IB1wFBVV95cUxPVFlETTJobTVhUXpMMnd2cU9DdlVZU0tBYkxOS044eHpJT1ZPNVo3eWlQeDJZbWZUWlJvQndOcDF5elNwZm82dllWNjg5YS03bkVsSDlFbGpOaFlJcmVQTGVZdWdlbGNKUHVISHFHRF81bFk2WVRwdW50NTU5bmQwdlJLdkxxVW1rM0ItZldtNE9nV3hqMnBNNFoxSC05d3YzWHFqQWxUOHhSU2VfMVVqN3hKVDVIdGZzSFRxb0t2bUJ6UmY4QWhsczhuamI5RUZvY3VjZ3VqNA?oc=5",
+          "publishedAt": "2026-12-27T00:10:00.000Z"
+        },
+        {
+          "id": "a2",
+          "title": "Resumo de Por Você: Próximo capítulo da novela, segunda, 28 de dezembro",
+          "source": "Notícias da TV",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOXU1c1N6dWE0Y2NncThYdU1hbUFCSnc5MnJ0VUhDcm16M21ObGxZRXozNEoxNklXQ3dLWC1rbUFseUlZT0FQUGwxQXBoYWw2enhrZGlZTU1iRGVab29Ea1NYMlRwVFl6cWhmV2lfZzZwd0FkVHE5ZGh3WlVKdXpPN2xyU0ZWMkVGN1dnckRMME4teDJITWVkRExTR3Zuc0xxclZEQ1drWmRVNlNuMmp5a3lzUnJ2UjZFTTdVcmxuem_SAc8BQVVfeXFMTVR5NVBCUVR2eU1KWU8ySmFzREF0YTJtRDdPQ0pOOGZuNjFSdVNycnlOeVM2STNvYk1zbHc0cjhnazhqSG1Xamlrb1haT2dCOWhIY0xZeXVHbmlqTUlZNzNuX1NBNHlLVDJCLUJXZmtINXFJNG5FVmdRMlVaN0V2Nko3OTBHWUlZUThxZ2k4RXBLRGI5RUJ0NXRQbERBR0UzR0htZ0ZwckJ4UDRHZU5ub0FYMk9Zd0k2TnlxZXItLWVaRXNqbXl4NE40MHBFbmg0?oc=5",
+          "publishedAt": "2026-12-26T22:20:00.000Z"
+        },
+        {
+          "id": "a3",
           "title": "Balanço 2026: Do futebol à bocha, Esporte de Jundiaí atende 10 mil pessoas em 26 diferentes modalidades",
           "source": "Prefeitura de Jundiaí",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNa2poYmJkelotaUUxWk9FWWlFTVhzdjJBNmJoZ00yOWVkSTNVQXY1UGVPUWY5bWs4cjA4bWFWQTFoaDFNZVQ5Y2tua21XRVRZRUxHNDZSalR2SWJOYmZMekZCRDdabHBYcmw0Z2gtdWdsUUVncGgzSHdiNWxvR2g4TTQ3Y0loa2puckM1SDEzaU51eDdkOHhrWEpEYUEtRUQtbS1Hdk5sZUFDbDhXY1JzbEJWTlVxbXhLV2NrRmRhbEJUdUNPUXhVb0ZrQnNWa3FwZVdZY2QzUnhQWUdXb21fVEtR?oc=5",
           "publishedAt": "2026-12-26T13:00:00.000Z"
         },
         {
-          "id": "a2",
+          "id": "a4",
+          "title": "Avenida Brasil 2: primeiro trailer da novela mostra Carminha se reaproximando da família de Tufão",
+          "source": "G1",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWnNaQlJkamNmV1lpamdJSzdoaWJpbERPcGdGaVFzR1piTzBLUk05djhSTWIxNnVuM0NvUlc1N0RIa196TzR4a2pXMUMzNkZnSnFYQkJZel80RjR5RkdGTlRUSUFZNEpha0VuTWVYd295MTVvNFlJWGFYdnhCYjA1c1NxZk1mX0Ixcmpnd2Y0ellkUmFOaEdPTldtWmc4SFlxcVJQYUs1T3RnVm1FR0JXQ1IwR3dyOF9DZ1FwaXc0MFNaQkZNYURNeXpBMXNQR1FCMG9RclVabkw5YVZ0QUd1VlhWeFhuZ2lQ0gH3AUFVX3lxTE1WMTAxaXhxeEdCWXMwdnd3YnVBRVpKV0lBWkxrY0U1Y2VKS2VmNXFMVFA2eTNUMTRxeGlTZmEyZHcyUDZjOUk3bFNqWFZXWFJuZlBJTWxpUnBuWXB6RDR3YkE5ci1HNXl2eWVGRk8zWm1MQlpUSzFXUTJrNjR1UVNlYVJ4MTg2MEx6dktRSGdFcTM3MnpGSWZkU1NPTktGZmNuQzN2alVZODMtemlvcU50bFAyY2dJUkZJQUU5NmlmLWdMTnFSTk5lTVQzMzFmYWNVMnIzaHFQSkZySmZWVnNlTWpwVmhKbTh0WlJCS2x1djhlcGFhYnc?oc=5",
+          "publishedAt": "2026-12-26T10:55:41.000Z"
+        },
+        {
+          "id": "a5",
           "title": "Avenida Brasil 2: web vai à loucura com trailer da novela",
           "source": "Gshow",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcXVHOEt2OV9DSWpNbDQtU194WkxxMGhsZmUtbnVNM2pmaFo5RlRDYmFiQWxHbXpSV2J2NkdaRXlZSmtVWUlPQm5DU2h5a09xWm1FWk5yOGtlOTBvSEFYNXItY3hZSktyZnFCbUNxdGJIRllNS1JUQndLLWJIcUlDREhFZ1FXQXhYQ0hleENESWNDdV9zTFVjdVhxXzBWNVZoUTFMaVo2eUpqdHFGRHhHSWNtNWgwRW9VRW1Z0gHKAUFVX3lxTFBycjA1VUJCQUFjbWs2bjVfZ3gyMVBzelRnMXFIaEt0c1Y2SWhGZkFDUmUxWk1PQlNSYU9OMVlhYXBQYzBRLUpUeE9PLVBESHA4MUphbW9aMXpxUW1GTkNhbW1KTlhLZjRKdHJyQVM4ejQyRFdXQm5iRm5OVzc5Q3I0dHdiUDRjYk5QNkFlM3U2WS15MG1mUmFOYy1NYkJWZ3cyRF90UV9TRnFfbWYycVc1b3RUblJHU3RYNWpLWVpwNzFtdDhmeVI0eFE?oc=5",
           "publishedAt": "2026-12-26T00:50:23.000Z"
         },
         {
-          "id": "a3",
-          "title": "Resumo de Quem Ama Cuida: Próximo capítulo da novela, sábado, 26 de dezembro",
-          "source": "Notícias da TV",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTHFFRC1TSW5zVDZFNzNJR29ZZW5YdTh3UWNIQ2I2RVhnX0pTeW41RVFKNUZhNzRGb01OWFpKU1B6bWZZcTVRTFg4ZWxxNFJaZWNpM005TmR6d2VJMkxVM3h0NVFzeVVHRGdUTUR5UDMxWVB4N2ZFWVhtVkhZREdLNjV0Yzk5dEdlaE5iVDg5NTVZZVFfcWhDTTBaQ1NYMDFLa0V5Z0J1aWZiRk5UMFRCVjdTelUwdGs1bHJrZmhFSlVtbzRSYzNn0gHWAUFVX3lxTE4yVUc5WnduLVdwSUtaNWxLS2pmODkwUGhvNW40S2twNm12eG1YTTJONVRGc2M1RDVWVkhjenF6OXRDbnJGTDFNY3NzUGdIVUlIWjl6eXh0WVhnckdNOWhxZlQ2aWN6czFqV3FiYWprQ3FTekFobG1tdExBbVRxcFlaUUZPN283aXRtcU5NVnVjSUl3ZXBQbFZVNlFGQmExYndjX0dKdDRmQ21VWnJXeXlsRG10WjY5eVRzeDBSS3BRUnpvSzhTVHNjRHRPUkZTdzB6Vk5vN1E?oc=5",
-          "publishedAt": "2026-12-26T00:10:00.000Z"
-        },
-        {
-          "id": "a4",
+          "id": "a6",
           "title": "Vai passar novela no Natal? Veja programação dos dias 24 e 25 de dezembro",
           "source": "viva.com.br",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlViaFc3WHY2bDNjQTdHbldUNkVrRDllS1FVUmFzbkFvbk1VV2RNR3B6MDc1OThkS2dlRVVzWHVqenlHZEc0cjVIMHlpZnY3VTdnNzJVWVk4emRXOVRpeEFuM1FtQmNsX1cwaFBiUjNlT2YzaGFNalNSaHl5T09iV19JbHRRbGdfTWNZYW9OZEdCUnR5djFMX1RXQncxbXVCNzVoNmhZNzZWN0FSTl95MTNPYw?oc=5",
           "publishedAt": "2026-12-24T18:00:00.000Z"
         },
         {
-          "id": "a5",
+          "id": "a7",
           "title": "Cinema do Dragão encerra o ano com sessão especial de “FOLHAS DE OUTONO” e filmes cearenses em cartaz",
           "source": "Governo do Estado do Ceará",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOUNHU3hmY3JmY1FOak9JeXEtd1dnRXhCbjdZQVBkSk1PakRpYzBnVU00aF9BWkM4SG5mbkp0QVV0T0lsUk93MzBnNUVDSlk3SmpHYXdVU01OSWgtY0lMOU42NDdZa0tCMUZpYUUtVThoX01mWS0zd0c1VEpReVNyanI1d21WUDVWMDliUFl0YUlrMTRhZjRaZ0dfaWxMQkJkMEtzZkIyWXNfTFhBdVI3WDNUdGQwMHRWQ0x4cDd2NWU1ZHNNSWY3QUdYY0hjQQ?oc=5",
           "publishedAt": "2026-12-23T13:08:42.000Z"
-        },
-        {
-          "id": "a6",
-          "title": "Nunes exonera secretário de Cultura após polêmicas da decoração em SP",
-          "source": "G1",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPcFlKMjRNSjVEb2gwVlJkcURTUkJJdkFmbGp2ZEcyWXQySm5IT2VXOWEyMTBaNmNEWWk5LTRJSVZJSzQ0RXg1TmwxS1IxaTVya0xzRXpHcGZpNVJteGlIeXdXYVMxUHJDOEFJTEJ0WUhIbm5OUzNRUnFuNWhfb2dsODNaV0U5aVgteUxjZ29WSFZLYlNpUGItYm00T1ZoWWxLSW1WSzBhdGwyZTIyc0tNTWtPMXdXZ3BCeGRSQl9NZEFQSDhUYTRicFV1UGUyMGxXRUI0b3RrUnZvNW9sWHN0NUFDczhXMVJuV041eU42bmRTR2lvQ0lkUFhoYzllNVg5alFUX1p0el9FTzlLeERF?oc=5",
-          "publishedAt": "2026-12-23T10:07:30.000Z"
-        },
-        {
-          "id": "a7",
-          "title": "Resumo de Quem Ama Cuida: Próximo capítulo da novela, quarta, 23 de dezembro",
-          "source": "Notícias da TV",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaUJ1NGdkWkZiVWVibmZvU0Y5anpQRmZLblJPYnVlNjVDaTRSYm5INUwyWU9aQzVMd0pMQnRZMXFCZ1o0NGxBMHd4WTRXaVR1ZWhLNGZCV1pBUkFKQl9HUzdZVnFULTROUV9jUlhJSmVBNHI0UjdibFpNUmZMbDhEcEN1UXdiVHdtRXQ4dFNiZVI1TVhfQkhOakl6SllZelRJSE9wX3R0WjVOZjRueFluQklsWW9xOFhhc3pSZWRwVWZxVEljSDRZ0gHWAUFVX3lxTE1qUVhPekowN3J5SFp4ZWp2a3dUbFFLVFpzSElXRExYbVlQU2trd1ZoNi0tdGZ2ZU1YS2sxa0J6cEwzN3V6VlVIOVJpeW56bE5ibkViVll2Y19PX0k2R3NpVUd4eUxYRHpRS2ZxaWF2MzNWRFRRSTk5SmNqZTV0QWgxbHJ2OVZKdlJ4NTFRQ1ZLR3A4X0ZYZGRxYkFfQkpPVE5FdzBXenh4LVBfVUpSWEc4LTU0WnRMYWJteFNwTUpWcGJtNTl3NkFGQ1dhWGhHZzhnQ0xxSmc?oc=5",
-          "publishedAt": "2026-12-23T00:10:00.000Z"
         },
         {
           "id": "a8",
@@ -627,17 +630,17 @@
         },
         {
           "id": "a10",
-          "title": "MinC representa Brasil em Festival Internacional do Novo Cinema Latino-Americano, em Cuba — Ministério da Cultura",
-          "source": "Governo Federal",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR3dFOFlBd25UM3FPc0wtMlhuM01FUHJHWW5ETEh2ZDFrUjkwVEgzQ3BTZGxUUHZVUEhlcjdBam5HUTdrcGZFOUN5UFlaVjJtOGtaNlMzd2xFWFdMUEttSlpnYmNIa3BzQVMwUEdQRmRFSExBS1Faa0FzcmtYMkE3SmNzVjRxT2FQRTJWYTVZZ1NEODNIX04xUmlmMEx2N1o1ai1zZFdPMVNVY3Y1UEdoRXktOUdZdmFVLUJBSmwyT0h0WElVRWthRi1wQ0c0RUM3N1JhWlJn?oc=5",
-          "publishedAt": "2026-12-22T19:10:12.000Z"
-        },
-        {
-          "id": "a11",
           "title": "TV Cultura exibe espetáculo inédito “O Quebra-Nozes” na véspera de Natal",
           "source": "TV Cultura",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQUZ1NzY3Z1pWMWxiQS1QOVd0YW1ldnVvWkYtY19xUVRPSmozWkFjaWxob2NvbExleG9hc2oyVUJyZXgyS3V1dGxRNUtNclFsaHZBaGdiYlkySEZJYWRJa1kzUUFjdEtINlBMN3VjRE91WTJyZE5lMUtGdDh1a2pkbllzWXc2NGc1SkpzQi1hZ0hlWVhRdUZ0dlFuelg1RXozOUlGdEJiNjFvSkE2SnF4SHBkTUcycXA3WGtjQVJCUm5NaVFabU50ZmhqVVVva2dpRkxLYzVZV1EwdkE?oc=5",
           "publishedAt": "2026-12-22T18:20:00.000Z"
+        },
+        {
+          "id": "a11",
+          "title": "Ranking revela top 10 camisas de futebol mais vendidas em 2026; veja modelos",
+          "source": "CNN Brasil",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLXBROVRUUzJmVG9zVXotbmgzOF9HUjVzejF3ZjVqTVUwQ0NDbl9ha2VDM296NWZQN0d2STJ4ODV3OUNkOEhLdTNVVmZETW9NdWU5SXRnRHpfTWF2MHNGZWt1TUo3ZVRPdXpaNGlwbWdrZTRGaXA2RTY1WHRIY1oxT2tfSW8tRGplZmFWR3V1NWllcTk5cm5fdmtrZ19xSFNHa1JtMllXb1RVTmxPRkpqck1BYnNseDJHWkdtTU5Scw?oc=5",
+          "publishedAt": "2026-12-22T15:44:13.000Z"
         },
         {
           "id": "a12",
@@ -648,80 +651,80 @@
         },
         {
           "id": "a13",
+          "title": "Ministério da Cultura abre inscrições para curso gratuito online | Radioagência Nacional",
+          "source": "Agência Brasil",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRTFJQzFsNlMyYVk2VnhvOURITV9NQXpnZ1BpNm9VTDR2VG44cjlGa1l2TkVLNkh3bUhrY0JqTXlsbnNHeGxmZDlyTzI5cTlOM2xTUjFpUUlGeE1mN3RDRjltb0ZvaU84WGkxSUVSR2NzcGlXRjdGNWRDVEE2Z29scEhiSTM3OGdzdGk3UjkzVDlQQXdUb1FSMlRFSElISm9wTTFDQUpORWFQYVBINGlZOGJ4amRQSzNqVEY0YnBxRmJGYmphOUpXTWNscS1pVWFkbHR1R3RjbTU?oc=5",
+          "publishedAt": "2026-12-22T12:04:00.000Z"
+        },
+        {
+          "id": "a14",
           "title": "Projeto que cria Política Nacional Mais Cultura nas Escolas vai à sanção",
           "source": "Senado Federal",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUzg0dlJ6alZxR0dmQTNlZzRsMURMRURMb0pUeElpaTdtYklqay1rZ1NBX3dKOTM1dXlwRFBGS3FXMWVmX19sWktWbFFxb0JlNmlVeHNMajU1dWNadlRYUUVqTEpZYmNYb2lBMEhjWGlBeVlJaThqWXRaYWJSU0pxcnFtT0U4TURmVXc2V0hfblVHQVhwckZmOEtOZHVsZXhkTlVERkRjQzI0ckxjaTgxX2s1U0tMVTAxSDBxUDBlSE42N3pIcVg1SQ?oc=5",
           "publishedAt": "2026-12-21T21:50:34.000Z"
         },
         {
-          "id": "a14",
+          "id": "a15",
           "title": "Quem é Marcelo Sant'Ana, novo executivo de futebol do Fortaleza? Veja",
           "source": "ge",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWG0tSlVwRzNPM3gwbUxpUVpfOThMb3Jaek1sUXlWS1h5SFdTaFFZZTFTUVI0clFVTm1CYUZWT2Nvak9pSjdkREc2bFVuMklPZDlTQmVvZmJld0xMZXZsWllEamgxc1VBdXFSVVlCelN6akdDR0xNc19mLVdrVEZ1ejVQV08zZmlVSE02eWViRUc0ZUJHYTRMRWdUWWR2VEYySUhjOG90ZzhMaTJ3NzdBQmdrYmxkLTJiNFQzRnpINEp4QldENVVfLTkzc2JnOW84V2RRcFdR0gHkAUFVX3lxTFBIM1I3LUNydFp3R0NYVmwyY0xCUkdEMV9uR1paY2FWdjdDM2toSVVFUWJqa1lvdXYxR05CVnZFUHhpOUtaRUR1aHVTVXJ4dHdGOWl6QkVQT1hGdEVQVk91OHdSMURCVnhWV2dtMWtXc2tiSk0xbW1qdW9mZFoxeG1zaVVJUlVFWmlVZE90OWwya2x3RVFTSXI1NjFQTG5qM01wQ293X01pRGxRV1k2Q0FxUnBoZGcwZmROcTN6Q1pKc0xXY2FXbElqTl9nYnZvNmdURHBKTXFJT0xtbmQxRWhzaGF2ZQ?oc=5",
           "publishedAt": "2026-12-21T17:55:34.000Z"
         },
         {
-          "id": "a15",
+          "id": "a16",
           "title": "TV Cultura apresenta programação especial de fim de ano para todas as idades",
           "source": "TV Cultura",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFdreWZtMTdkeEM5SGhqQmZBYTVSNlB6dHZBMm5HYmZpZk9IR0p0ZVphYXBpNThXc0loUHREYS1UamVsZ09IeDZpallwcjFTOFpBUTlDSkVqT1ZGX3ZOYzRWNWV1amZDTUg4c2IyWFdUX3RxSEF6TFhUaGNpQ2tqOV83UUw1eUoyejh3Nml5MXlCemRnMEx1YkJwVVd2aHdCZmttU1ZTXzVZZ2puQjNJRC1QOENySzYzTlY3U1dJOFZvd2N3d210X3Y1NC1MTUxjSTkzYkcyNjRwNG9yemJtdXRnZw?oc=5",
           "publishedAt": "2026-12-21T14:05:00.000Z"
         },
         {
-          "id": "a16",
+          "id": "a17",
+          "title": "MinC alerta municípios sobre pendências que podem impedir novos repasses de recursos da Aldir Blanc",
+          "source": "Governo Federal",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMWd3Q2xfLUJUb1JNT2kwdE16T05fZUUzU1daRjdaUk5JZGUxVVVQUjdKUzVQa2dTUTVqRk0waXlfV3JCaEozOGRVZXpUUWwtQm9rck51SEVWTy04Y3Z3T1k0UGt3bVNGMUlpaVJRcDNqYUNMWTZBZ0pMVXVsa0ZCUm56Q3puNVlqbEVxdkdhTnctZFpKckJvdFNFS3N2c1ExdFRxZ3FmazNodjBBQW1UYXNwWXM5RG9Ud3NiVE9DcVFYZ3FBQWEwZExudnN5RnVSNGMxbFNtdXNOOE1aZmE2c2FjZlQ?oc=5",
+          "publishedAt": "2026-12-21T13:01:31.000Z"
+        },
+        {
+          "id": "a18",
           "title": "Estádio João Cruz recebe semifinais do Campeonato Barracoqueirense de Futebol",
           "source": "Prefeitura Municipal de Barra dos Coqueiros",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUlAwWEhqLW9HTUkwVE1LTlhibUhsbVZ2MF83VTBhQ2J5WTd0M2dwSVNTZnI2dU9uVUZoc3ZkVkYxc2tZZHRuRFRobDhUendabldqTnlPdXVtaUZ3bmlUZnNjNUNhQ2IwZUhzSmxfN002RW1ha3RWWlRuam1pSlJpM1N1c1VJNHFxeFFoMnFyRmNGQTgyX2dKbnBDbzVMRFJaTHpRUmY2UlQzSGdRdGVrSWF3RGRIX0ZGYzl2d21IWHNEbDZKZzhVdHZqVUpHaGhrTlE?oc=5",
           "publishedAt": "2026-12-21T11:27:32.000Z"
         },
         {
-          "id": "a17",
-          "title": "Prefeitura de Sorocaba distribui 1 mil vouchers para cinema – Agência de Notícias",
+          "id": "a19",
+          "title": "Prefeitura de Sorocaba distribui 1 mil vouchers para cinema",
           "source": "Prefeitura de Sorocaba",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeHFHZmZ1bzFEbzZ4RzlsR05mYzljS3E5V015VW5qWldqQjhVSW4td1VzcEk5b1VMQXh6SXNfdjRGSlZhem5GWFhBeWhEdU1iSXM2X2Y5VlFSbDRyZDRzZ3dHVEZsakNIOUtVNXd5UXBfdkNWeUlZc2pob3dzVEJEQVBnby16RFMzZC1HVnV6RnJxWnB6UjNkVmpfakI?oc=5",
           "publishedAt": "2026-12-21T11:00:00.000Z"
         },
         {
-          "id": "a18",
+          "id": "a20",
           "title": "Marcelo Sant'Ana é o novo Executivo de Futebol do Fortaleza EC SAF",
           "source": "Fortaleza Esporte Clube",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQek1XT1dpcmNvMjdSZ0dLNXhWMWlCbGM4QUEtOVVIMGF0MVJyaGItU3J6dTA0WFZpbmc5bXRaY3dzVlEyc2Rwa2FYdVZsLUdtME55WXBIR1FJQ2hka3RxYzJjZGNYLURvZ0RhY2VFWTQxOWxBbjJLYldlMk9PNGtXX0IyTWNSYTltWjlkbVdfM0puaGF2ZUctTEVKWQ?oc=5",
           "publishedAt": "2026-12-21T00:34:00.000Z"
         },
         {
-          "id": "a19",
+          "id": "a21",
           "title": "Camila Pitanga é a atriz mais cotada para protagonizar primeira novela da autora Rosane Svartman às 21h",
           "source": "O GLOBO",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTWtGdDZIYTlMdnk0MXk2Vmp1X1FLNHp3bFY1TXowdXJIUzJST2ZaeWFHbzJiQ1EwNW8yODZzTEF0X0FNQWZsZm1TU01JUU9SSlpCNVYzRTlnWFZUWE43N0tpNFluUUdORnhjUXhNN1ZuWVR6RU5qbW1ZdzJZMTJRMTZmendFUGYwVHpLbTdveDRWRXRqMW5sbV9sbDYyRXdYQ1lmLS1sQ2o3NE9wZmh2MUJxQUdwVEdPSkFVLVNia2tGcERPRnlnYTVGQVVlOGxONlFvb3hZbFFINzBlbVhnRXAzbjRFc2MyY0Y3c3dGZ21fNUIxd291RkthaF9xSzDSAY4CQVVfeXFMUENlWXM3T3BjYW4teW1HekRJYnp0SEZKOU9FRS1vcU4ydERkQkVNcUtUY1EwS3NUbGYzS09kTjdWZWpYMWhac1NsQWJnMXdVdjVMYkNrbTNVYThFTUdJWU1LcnNJQmxrN0hZbkpNb0RLMUQzTmNpbXA1UVVQcVctOVBOY2ZKUG1rRXFNbFlMQy0zNUpDXzI1c1ZMUDN4aElOX2ZZVDJfTlFFQU5xNU1nVVpNekUxSjRyeGgxbW5nZHVuekw2V2VsWkJ3X0NEVmFBajUyc2M0aXFhdDd2WHB5aFBCOTRpMWU5Z0QzZDZrLVBIc2hDS0wxcEZCck5rcGp0ZVRjZ0M0UXJxWnU5clN3?oc=5",
           "publishedAt": "2026-12-19T07:00:00.000Z"
         },
         {
-          "id": "a20",
-          "title": "Resumo da semana de Quem Ama Cuida de 28 de dezembro a 2 de janeiro de 2027: Brigitte faz revelação sobre Pilar",
-          "source": "Gshow",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcTZOQS0xTGZBakNkOTlYRVJZbEtVb0U2Vnp2RGQ0RlJzTWVWeU1VT292dThUVkNlRWdxeDdTSXJSYi1vRzNCWUJLVFNxSkFhTHlPbE5hbEJfNXFQMGFWQ09LZEl2OXluMkkwZ0ZQSTY4RTk4bnk0V1lfMjNiUW94NHo3NXJtcVFLODAtQ0dyeUY1cHdpT1ZabDg4cENLTWpvaFphUDk4cFpfb3pvSnF3Y0pn0gHAAUFVX3lxTFBaam9HS2dQTzlVVlNhbng2S1ZMZTEyMHB1TVlCMXZKMW5UUF8zRndYMVptalg4N0swbXBrUm1sa29QeVFLVzQ1ZGVCNFlNT05RTVB5WFFYbU1SV2wtY3VpMEpQdnIxcVpCRTR5ckZxSUdsMnNqZHdkMmZ4MERrVGpjWVdsQk1SVHNYd0Q5ZzVVQ0E0NnQtenl6RjlXZDRScGhpNnV0NlRndkphSm1rYmh3eDFUTk02OHRkR2xiWEZzNQ?oc=5",
-          "publishedAt": "2026-12-18T08:00:00.000Z"
-        },
-        {
-          "id": "a21",
+          "id": "a22",
           "title": "Vanessa Giacomo fala sobre entrada em 'Quem Ama Cuida' e reencontro com Antonio Fagundes",
           "source": "UOL",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLU1GbkFlS1ZDc1pEeFRoYXNUekVwOXNkY2lFSGlqMXd0Wm9ieEl0cElFWVFuWkl1YVZXSk9Fdk5adHJnZllvUGI0T0RQdnRhaEhDb05nTWs0RVphRXQyemJPdjh6UFFvMGkxN1RKMmoxY0FXQ3JwUk9BOTd1aWptYW85bGRDa0FMZG9fVW5wODI1VlJXcVNqZGh3b0FqbmRPd1Jwek5mWkJoUUNIT2cwOUhxVkpXMG9hZmJITFNIX3h5VUxzQWNjNDdHTUVKRnB4WEJtcw?oc=5",
           "publishedAt": "2026-12-17T08:00:00.000Z"
         },
         {
-          "id": "a22",
+          "id": "a23",
           "title": "CBF oficializa calendário do futebol feminino de 2027 - Confederação Brasileira de Futebol",
           "source": "CBF",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa2hSbDlWWE1HZlR4VENHam03WkNUd1JHOFlmemlWb1RDeWZwc0YxeV93OWhUSi1XVTdKMUVVTnd0cDdjLU1iZElOSkw0QlkwZjd0dGNpbEgwS2lhbG83X25BNUlKa1M4NTR1dndaNHlUZEhlQ1Fwdk1JT3RjdWFhb3JKT25mekNBZG14M2NYbDRjemhuS3lDM0FUZGRWNVBKT09IaHZWNGFWdWJld0l2S2NBZ3VnMDd2Tl9INWZUYWItd0pFcERBQ1hvMXdHZmJEYXhR?oc=5",
           "publishedAt": "2026-12-16T08:00:00.000Z"
-        },
-        {
-          "id": "a23",
-          "title": "Fala de deputada sobre futebol feminino provoca forte repercussão",
-          "source": "Agência Brasil",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdmhtdDJUYUl5blNuZ0hLY3JYZ3hpZDFIVjZQeGVLSVlhbVhxbGZKdDRYaVNlRjlHbElYdUt0bVVqeXgwaVpocjNLMGlKOVd6WEY4TEhkZjAycHY2YWpmMjIyOWNfc01mcy05Z1huRURpeGgySWRTR1p5SVdsMF81VXQyTXQ4SXcxVUJrZ1FvdlhPQ21hX3ptQVhOSGMtZDZqcktWMTJTYzhNdmhWMjR6ZDZMS3EycXEyRGQtcFFzMGd6QTBSdnpfZHRiWlV2eVdrNjI2dU9XVC1MVDg?oc=5",
-          "publishedAt": "2026-12-15T08:00:00.000Z"
         },
         {
           "id": "a24",
@@ -743,172 +746,171 @@
       "id": "mundo",
       "name": "Mundo",
       "headline": "Assembleia Geral da ONU aprova Catherine Pollard como secretária-geral interina",
-      "summary": "25 notícias de 17 veículos entre 14 e 25 de dezembro.",
+      "summary": "25 notícias de 17 veículos entre 14 e 27 de dezembro.",
       "keyPoints": [
         {
           "text": "Assembleia Geral da ONU aprova Catherine Pollard como secretária-geral interina",
           "sources": [
-            "a7",
-            "a5",
-            "a12"
+            "a8",
+            "a6",
+            "a9"
           ]
         },
         {
-          "text": "Petróleo fecha em alta com prêmio de risco elevado por tensões no Oriente Médio",
+          "text": "Trégua comercial entre China e Estados Unidos, tensões no Oriente Médio e balanço da África em 2026",
           "sources": [
-            "a9",
-            "a1",
+            "a3",
+            "a10"
+          ]
+        },
+        {
+          "text": "Guerra da Ucrânia: um ano marcado por escalada militar e impasse diplomático",
+          "sources": [
+            "a1"
+          ]
+        },
+        {
+          "text": "O dilema do Oriente Médio e as escolhas do Brasil",
+          "sources": [
             "a2"
-          ]
-        },
-        {
-          "text": "Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional | Repórter Brasil | TV Brasil | Notícias",
-          "sources": [
-            "a3"
-          ]
-        },
-        {
-          "text": "Em decisão histórica, ONU terá primeira mulher no comando",
-          "sources": [
-            "a4"
           ]
         }
       ],
       "timeline": [
         {
-          "date": "2026-12-21",
-          "text": "Gilmar Mendes vota contra guerra de decisões monocráticas no STF",
+          "date": "2026-12-20",
+          "text": "Comércio de petróleo entre EUA e China pode ganhar novos rumos; entenda o plano",
           "sources": [
-            "a13"
+            "a19"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "text": "O que o impasse no comando da ONU diz do multilateralismo",
+          "sources": [
+            "a14"
           ]
         },
         {
           "date": "2026-12-22",
-          "text": "Ataque no Iraque mata comandante de facção pró-Irã, e Teerã promete 'vingança dolorosa'",
+          "text": "ONU discute comando interino e cresce a tensão em Cuba | Radioagência Nacional",
           "sources": [
             "a11"
           ]
         },
         {
-          "date": "2026-12-23",
-          "text": "ONU-Habitat mapeia condições de vida e moradia de 4 mil pessoas em Mauá (SP)",
-          "sources": [
-            "a8"
-          ]
-        },
-        {
           "date": "2026-12-24",
-          "text": "Conflito no Irã provoca reformulação de alianças militares no Oriente Médio",
+          "text": "Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional",
           "sources": [
-            "a6"
+            "a4"
           ]
         }
       ],
       "articles": [
         {
           "id": "a1",
-          "title": "Guarda Revolucionária ameaça paralisar petróleo e gás do Oriente Médio se o Irã for atacado de novo",
-          "source": "Gazeta do Povo",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS3BPd2o1SkFJXzlMZ0FoYTdKczVNQXgtTHN1MS1haEhrNjdzTXA2VEFXSTYzcGtRbUlnQUFfYjRQQzQxR3lEX0JFWHBZZW5qTEtfOExuZ2JwM0pISXo4OUZ4b0tvSmFoNWJ1MExENnRIbENWcXc4ZnhlMkNCakxHbHRkd3hidEZ0bTVkUlV1N0VsMGFEZHBINGIxVmhDWTgzd0hqR3h5bTJjcFhkbGRpQm1SZHVISFpVWll5N3dadDZGYm16NWF0SlRHcGRnNDFQc2ZXSw?oc=5",
-          "publishedAt": "2026-12-25T09:30:00.000Z"
+          "title": "Guerra da Ucrânia: um ano marcado por escalada militar e impasse diplomático",
+          "source": "Brasil de Fato",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVmxQRU9yelhNaUNfcjRfTGh6UWhuQktNXzhfdVA4OVZxMTNlTmZydjFON1p3Y2ZhanRfWnFLb2daZGdlNkpWV2JrTlhGS1VZdFl3SWpTMlBJRURmT3FDSlNPek5BZ0VNc2lSdjQ2VnphWjZFSGpvVWp6c2ZxenJLMElzWDFkdVdNRGU3RkFGTTRuS3NwRlNETUo3bXBpNmszSFJFc0xqdUZDT0g2UlNiWE5JZ1N6bm5WdzlF?oc=5",
+          "publishedAt": "2026-12-27T10:00:00.000Z"
         },
         {
           "id": "a2",
+          "title": "O dilema do Oriente Médio e as escolhas do Brasil",
+          "source": "Jornal do Brasil",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUG12Rnl1WVhaUUlFX2RwS29EUmMzUzVxc0lHd0tqSTdYdW9ScmdnMkhwZmN6Qk9PSTEyYkVDUVp0WUdjUGZETFF5cS1qQlFwaFZuSmMyMEF0TVNXQW9lWFpLeF9iM3kzUmR4eTBOTXBrT21JX1hsTS1iNmpBRFBfUjJUQ2w1c1Q2ZGFyOHhfd0xoUE15QmFhQThyZDN5SG1YOTVha0FUSzFmMWIwV0RiQ3lmT1FfQdIBuwFBVV95cUxOdUdnZWlZOHozUmVOWjk4MV9WRF9rY05HZHY3MFcyLTJRaUVaa2RWWklxc2xrbmM4c3J1dHhwbUVxVGdDOE9Mek04RG13WnVPd2tneHI1b2dJaGtsTmd2a2RNdVpnUzdrY0FKdDVVOFd6LXpleVRTbC1CMnVNVXpWSDVFaWRaajJaNVVpS0pNRlZ5TWhUN1VIQkhJa21KeDh4SkRWVWhlaG1VcGN1MVY2SHcya3lhTnVlX2Zj?oc=5",
+          "publishedAt": "2026-12-26T18:45:00.000Z"
+        },
+        {
+          "id": "a3",
           "title": "Trégua comercial entre China e Estados Unidos, tensões no Oriente Médio e balanço da África em 2026",
           "source": "Tribuna do Sertão",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNYThfNTF4clBqRUo0aWtsMEJuZWFoS0FDM0pkRUpnYS1uWERJQUZRTEFtcFg5dnpqang1ODlZMkp0eE1NeXptYXZkUTM5ZzlWdDBRTnRFbjgybVRySHM4akFVcjJ1R2hkeWh5ZXlYbHFXRG01U3NncXY5aTNrdUlRMURhQUQ1SzEzTDVRa19UNE5fdE5iLXlHMUVTZ3Y4X2sxWkRiTUVDaGtFOWlycGVTLVNhemtfcndCNlFHM2hFdHhTZmJiU0FKM3g2TmdDcGdFTjRVYWRBSElsLS1KX0t2V3FlWFUxVmVsa0xmWE9qQQ?oc=5",
           "publishedAt": "2026-12-24T22:20:00.000Z"
         },
         {
-          "id": "a3",
-          "title": "Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional | Repórter Brasil | TV Brasil | Notícias",
+          "id": "a4",
+          "title": "Retrospectiva 2026: guerras e tarifaço marcaram cenário internacional",
           "source": "TV Brasil |",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaTlGTTJWM2tCWG5pRF9HQ2hpNVhnajFrczQzTEE3Qm9qTWtzeDdzZjVrWUVITDRqbk1ldGpXREtSTHhhQWtXak9sS3JxRDhsXzY1cXZwTzBlTG5DYmI5cTRBOVRRY2VUdU0xUXM5UWVrX2VaM25GS0d4djBpdzVxZGFGd3BrVmdua2Y2ZXEwcDNHV1pqYlNCT2ttQkhNaHZTbloyZDRyYnZMTjcydVZndm5nYnF5S212UzVEQg?oc=5",
           "publishedAt": "2026-12-24T22:00:00.000Z"
         },
         {
-          "id": "a4",
+          "id": "a5",
           "title": "Em decisão histórica, ONU terá primeira mulher no comando",
           "source": "Agência Brasil",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNanBnMVNNSUVQRXU3SXhVc1lkNmNkQUxBYWdUZ2xjd2RwNW9wLTREdDJpTTA4anNvMUwyNmQ3LUxZeXZ3SFJRclMxUU9kUVA4NzVHeElMd09LbHFLX2Z2dnlBMWgzTjNWUm5qNG11Y3h2YzM5MFZfaTBISWdiakt2SFd5c1M2ZFloWkRhVU8yY1JWXzhDSnhNWXh3cEhhUVFBM0FUeWZYNUIyMEhwSnZqa1hCOWFDa0pONGp2SXRlZDlTTVdEOC12TzdXUl9IWWNmdXRYUmhB?oc=5",
           "publishedAt": "2026-12-24T18:15:00.000Z"
         },
         {
-          "id": "a5",
+          "id": "a6",
           "title": "Assembleia Geral nomeia Catherine Pollard como primeira mulher a liderar a ONU",
           "source": "As Nações Unidas no Brasil",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQamdtOG9PLUwwWVY2SExpT2tVQ3FjUi1IVFI1UVRYOFJCTDMtekR1aGExdzlONDc1LVEzSlRsYWNRUDlaVVFfT0RnRmhzblFhLXhEUUZTUTRENnpNTlhTSnVoSVRNMWFmcmRaaUJsSFFVT2RoWlMtbG05WnVYODJVNW5wa3ZSX0Z6cWpRVERKVnljcmVDSlFHVXFNYkd3MEhadzFhNVlwUmZLbUstZmc?oc=5",
           "publishedAt": "2026-12-24T12:43:51.000Z"
         },
         {
-          "id": "a6",
+          "id": "a7",
           "title": "Conflito no Irã provoca reformulação de alianças militares no Oriente Médio",
           "source": "Portal VV8",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcVNzUFVBWEU2cWJpVHZ5bUlWMzUxRF9HSnNpeFA2U2R6WFNRRnV2MlJpRndkWDJrcjB5dE5VVHAyNm5OWDdjUkNYQk04R2Y4R0lIU2VpWGRjc08zS1pEeDhZd09DR0QzMFR5MFNPUHhwb1ZmZzEzb0RpaVBudUtVTHJCT1NPVVFPek1LZEJSSDFMbFotajNYWEM1NjltcU1MMXFsUGJxYTk4X0pWaWV4Ri1XWDQ?oc=5",
           "publishedAt": "2026-12-24T07:32:37.000Z"
         },
         {
-          "id": "a7",
+          "id": "a8",
           "title": "Assembleia Geral da ONU aprova Catherine Pollard como secretária-geral interina",
           "source": "UN News",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBkWVdmdE5BQ3g5V2dGVzZ4cWh6R1dpMUlibmdUMEFVY3c5V2lQWmhhakxnbFMtQ1JoOGtqOGVzV1NaV2ZOaXlkd2lfMTJSMFA5U2tkNFR1SQ?oc=5",
           "publishedAt": "2026-12-23T21:19:33.000Z"
         },
         {
-          "id": "a8",
-          "title": "ONU-Habitat mapeia condições de vida e moradia de 4 mil pessoas em Mauá (SP)",
-          "source": "As Nações Unidas no Brasil",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUzBacE9jUHRwU0xmZVBIbVo5U18wVWJBWXNjaTZmb2I0SkNMQ3h1WkRGWlM2WlNUcXpsX1ZOMHR0ZTVGckM3d29UOUlRYndNeXZXeURwNF81V3FscFl3ajVwVmlLalRiX1hWZmcwSHNBOVJrQWZ4b3pqMmxLOFRiN0lmWlQ5MkFHYTVkRjRWNU1UaVN4UmNQam9YNzd1ZklKSmZBZWRGYlhXS3lXcS15UWVOdjZTaUhNZ0hVZW5mLTlRdw?oc=5",
-          "publishedAt": "2026-12-23T13:03:50.000Z"
+          "id": "a9",
+          "title": "Assembleia Geral da ONU confirma Catherine Pollard como chefe interina",
+          "source": "G1",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNWJva0gybVhTMTRaUDg3dE1BbWNEMUxnSEpGblNzaDlQQUZ3MGZGclRHVHUtdnpQMDVETjMxSlVOTHE2S3NBSzlHRUFIN05XYmJaZDJZek96VzRNZHlhZG4tbmFnUERKRXZnWkdUZV9RNUJ2XzhkclpaSnBsUkpJeGppdmNrUG9Jbkh1M1dTRWh5SkV3MGZSemJNV3pwanpTOEN5dzZVMmhjWXZtbDFfYU43T2pfZGdydXhqQkRPQdIBzgFBVV95cUxOZHlqOWltX0NvTXhMZUowYi1XYTNSWWk2NWdpcmhFZXlTdXZWcHA2YWVmOUktaC13aUdrblAzeWNfVHZOLUJOT0pVbzVLTEJld2xhRTVRamFnWnRob3k1UlR0TG4xSmFvdHBmUGF4Y1hHOHVjYWdSbWxma2hqQk8wSGEyYXZFM19HemZ2d0g1SFp5aUFGbjhKcHJJbzJYWFFQdklBMVpCTU9TR1VyQmROdHM0S1dRNG9qTWtmc01ZU01hdTNIOHRCVlRRdTVzUQ?oc=5",
+          "publishedAt": "2026-12-23T20:27:29.000Z"
         },
         {
-          "id": "a9",
+          "id": "a10",
           "title": "Petróleo fecha em alta com prêmio de risco elevado por tensões no Oriente Médio",
           "source": "eixos",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSGpiTXhyVkR5S2ZCaGNQSG1MdDdhTTdiZ2hCZUNmNllaY2ZmMVBtdndaa1ZIakNYd1UtOHI4UG85UGlmTWJfdkxCaldXN1NnRERScUZrMVlrRFhLc29GYXNFTDdHRVBqNnIzdEtMdFpZN1JTU205OUF1RXVWX3ZidlNvNFdpUm1vaWp6ODFkQVhBbXNBTkNMQ0gtMUp1OWVtR3dxcThkb3hZcG9LS2dQZzlnTHFhZjA?oc=5",
           "publishedAt": "2026-12-22T22:39:20.000Z"
         },
         {
-          "id": "a10",
-          "title": "Petróleo fecha em alta de 3% com prêmio de risco elevado por tensões no Oriente Médio",
-          "source": "InfoMoney",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYjRjS3ROZTBYWGJNd0tNNWxwTnlaNTZ3NVhYV2RacmlfcDlpUm02TngxLWJnM2VjNHlCbjN6MjQwU042SGZjWGw0c3FUb2txMm41dkNfYU9aZVBMYlpfV3F0RlkwTmNLclpWVHU5RFVKUVJlcWlmc2RzMlVVakE0MFBfbm8yRkRhT05actIBkgFBVV95cUxOOGlxY25ubFgyVThxOFRFU2JTVGRZUzFKYWwyMGk5X1JNbFBzbEg4UThzeXhQYzVsSndoZUZOMU9qY2M1ZXJhREN1ckNYSkZjOWxCeHlEdVJxa0NIOGc0WmVmU3kycm80bzN5OFdBbWNidjRYdmpIci00OUhUVjdMT0xBOWRkWEU5bzBMY3BrY0VOUQ?oc=5",
-          "publishedAt": "2026-12-22T20:21:34.000Z"
+          "id": "a11",
+          "title": "ONU discute comando interino e cresce a tensão em Cuba | Radioagência Nacional",
+          "source": "Agência Brasil",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ1Q3QTFVSmpPSGljMW9GSVZ1QzNrY1dWWDR2c0pSVm5fbXpVZmF6TFpiMXluMTM1X1VkdVpSTHlDVDNQRll5akpQOGJMZmVhZFNYVjFUVUQ2ZVRLSFdFaUdzUzFFQ0MxR0lEZVB0Y1ptN3RqNnF2aHNNUG1hZlNBNkhTdFdyNDk2QzNCTks4bjh6WnVaLW1YMzM2SzhZWmpMU09vbTE3YVF0Zmx4SXEzdUJTbWRMQ1NHRGJ4czFrY3J0ak9wQ3JuTklYbmppeURZ?oc=5",
+          "publishedAt": "2026-12-22T22:10:00.000Z"
         },
         {
-          "id": "a11",
+          "id": "a12",
           "title": "Ataque no Iraque mata comandante de facção pró-Irã, e Teerã promete 'vingança dolorosa'",
           "source": "Folha de S.Paulo",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcVZPczdiZ2JiWEZlZlJvajZCWXJOcWlvR0xCbVJOZjlVQjVwQktOd01vemw5TDRrVzdPNFB6bGJ2aGROMGV1cVhpZGJqVUFGODZndTZzSnNiWmZlaE1BTy1iVEhGZVVNRDJpSy1ac3E1OUlmT202THJsX1RZRUl3c3h6cE93bEdjUFJiMVlmZWZsN2lfOFhFeVlQaExCYm5waHNkNW9zcUZXajE2bk94OGNHeFNNcXN3a0VPelFkNDZ4ZTVITkNHSFhjWFFKa2c?oc=5",
           "publishedAt": "2026-12-22T13:11:00.000Z"
         },
         {
-          "id": "a12",
+          "id": "a13",
           "title": "Catherine Pollard, da Guiana, é escolhida como secretária-geral interina da ONU e será a primeira mulher a liderar a organização",
           "source": "G1",
           "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQRkR0M0hodWxyallMWjlYbGVDdEFhbUVFM2tiRnJBWlNIYzk0Q2IwRmJIeFZYcC1kSEMwVjVrYWJsdHRtVE9IYm9EbGpVSUdZdUMxUDZrNjR4Z09rNEhxRG1TNFdnd2R5ZzRSWUdjcW5qUmJ5Q3hoN0ZBejc2eE0xUjM4OGZGaUFjb3FRUkNGekVWenprak1oZThBQmlCUXl3SzVVSko1ZjRiV21JcVR2X0k2QUZHQ3g0b2RvWmZNSWFyOFN2SHl2eGJoczlHUWY4MTZESHlPc0RXUFlBNExtSVNYVG90X1ZBckU0eVdZNnpPc1N5WGRIYTdfS04zZ0FTSzZZZHoxT3plT1kzOFFxYVpRN21hVjDSAaYCQVVfeXFMTlhWTUhfZ2JzYnBveVRYYUxjdXVILWlhZjJGSTFIZDVHVFA1OGpWcGRxbGRRbXh3YVQteWRFLUlwMTlSZEpDc0Q1ZDRWLXRpcUVPcmphWVhCbnRpZ0owcWM1RzM3Y0JXWFlEZnI5eWY0TElNMDEyRFR1UTQxdVFraGF0cXJQR2VSMzB0X0VDeG9MaUNLNUFrYlI4LVhvMlJ5ZUQ4Rm9PSXBsZnByeGlsWXBUNFVLSWpvc1Zsd1VoZDJhc294dWotUUkxVncySkNub3hOSnJSSVJvWjBQY3hOanJsbks3UGlody1SaXZsZ3JLejhIT2tOOVlGb01HTHV0WWJxRmt0bElnckJSZWNjSTZ5TG51STBrNEVoMlFSeWxlMEtuVWJB?oc=5",
           "publishedAt": "2026-12-22T00:03:43.000Z"
         },
         {
-          "id": "a13",
+          "id": "a14",
+          "title": "O que o impasse no comando da ONU diz do multilateralismo",
+          "source": "Nexo Jornal",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcFJ1QlNhb0t3bVB0Zjl6TTFvMTRQUGRETzdWX3lZZGNyNGhaTjZaY1NDd2tkNUU4VnE1Y05sbVV2Z3ZyWkRhZGdXM1RmRkRkUHNlYnc2b0JrM3JMdFRGa2k5THBOQVUwUl9HR1lhY2kwVFpGT0NPd1NMYWJaN25NTl9oRXBlYy1YdWJwYU54YWZ6dVowRF96MzFyNko3Y1d4?oc=5",
+          "publishedAt": "2026-12-21T21:57:38.000Z"
+        },
+        {
+          "id": "a15",
           "title": "Gilmar Mendes vota contra guerra de decisões monocráticas no STF",
           "source": "Agência Brasil",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSU9HNlFmSFMxWEhUYVJCMWRsNnZJNEdFT29MMVVCZ0owX195ZzdMWmdmd1JNZnVRM0xTaVZrOW5PNmpDd2tyYTlCd2ZSSzVyOFQ5cG1uaF9HQ29MQ3pDeVhNaVVxLWktd2EwNTNQekZ1Um1jMHU0eXp6cFFKUWVHbFhScFF1aUtxX2UtcmR3REU1Q0szWlNjbTQ5Rk1wTG9leGszbDVXcjFqOVlzS3VnVWNFdUVUYTR0LVRZ?oc=5",
           "publishedAt": "2026-12-21T21:57:00.000Z"
-        },
-        {
-          "id": "a14",
-          "title": "Burocrata, experiente, esperança para crise: quem é Catherine Pollard, nova secretária-geral interina da ONU",
-          "source": "G1",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT3g3d1JPWVEyZmt3QjBBdXNSMzBzLUZwRExZanE0S3lCcGx3TExqbHFub2JpYmVpbElJbDgyZ1BsMlQ5cnUwTzg3TGJJSWliXy1rM0ZJNUtiSVhDZGdTaWRVNUNuR0NjekM5RTJsd291MHJ5UUNSZkhycG9yUFB5cWRXZFZCSmlmUC12ZmNnUXZSY2xkNGxkWVprWFF5VXhzOW16TTJNSndKX3RUTkRQODJxRWViY2Q1X0QwVUlldXBnR2Q0N2RYU2ljUHIwUHh1ck1lWjJrUnEwVElXUnN2a9IB7wFBVV95cUxONFhHeF9ocDVMdHBrTHAxR0h6Z1NxMGdOdkJhWk56QjBJcHdvUlU1Q3FNbnVYMG56cGtjTnBES0ppbGl1REp1TW5fWnlDWnNJbGwxNUVRVXZrQTFxQjNlXzdFNE13ZUhFX2paXzdJX19wMVV4MnpNbTBOUXFqUzBSai1Ha1VRZlVpOTJpZnVHdDRuMTByQndMdU5sYUhjUUFZbmZ5Z3Q4a1VjWm80WjI0M0I3VG5WVmNUaWNCMjNlQllJZDFoZ09QaHJDUnE0akZVX1hVY3Axa3gwa2VBbkNEZW02UkgzTGNvbHJKdGVZQQ?oc=5",
-          "publishedAt": "2026-12-21T21:40:18.000Z"
-        },
-        {
-          "id": "a15",
-          "title": "Projéteis israelenses atingem depósito da ONU em Gaza e matam três",
-          "source": "Agência Brasil",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQem5RREtuTDJWbE1QdFl1blVnV3lIdnAzYjhjOXRqaEh2Wnh1RkR5M3daeFN4Vjlhd0JmdnZqVHpuSHVSa1hlVFh1b1lHbGZPWlJDeXpFVzJVM0phMV9LN0ZOeWNtcFBXdTJYVnlWWE1hbUZDOUdCUHVBT0xhaFhiUmhqQnl6aVZoT0ZqN1FKXzVYWEVCWHVRdGtYRkUyUjVxZngyaXZmWHJNR0wxbXFzM0xJcEdKR0dpdXJSRm9acmN4NUg0S0F3Tw?oc=5",
-          "publishedAt": "2026-12-21T21:27:00.000Z"
         },
         {
           "id": "a16",
@@ -926,45 +928,45 @@
         },
         {
           "id": "a18",
-          "title": "Docente da UFG integra movimento que pretende levar propostas à ONU | UFG - Universidade Federal de Goiás",
-          "source": "UFG - Universidade Federal de Goiás",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEtudFIxVDVvcjBGMDBRcTRwMWk3Tm1lNUZrczVZODBTSnQ1UUxfQ3JFc05NcURMeVlaTXNleUMzVE50MTFKQnNzNGtzOF83SllBWFRaWWRPMWQ3TVBscno4VGxaMnNxbWY3TXlmdnlRdTN6XzZrUDdud1BZdTBsVUNuaXloZjJONUtKdlhPcjQxZDV6Y1E?oc=5",
-          "publishedAt": "2026-12-21T20:19:00.000Z"
-        },
-        {
-          "id": "a19",
-          "title": "Conflitos do Oriente Médio afastam visitantes estrangeiros de Belém e forçam cidade histórica a recorrer a turistas locais",
-          "source": "O GLOBO",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPS2VyQ0RaOWRnUEp6M09Lakg1WFdRVjdRUF80eTdOSm9GcUhJQkNMb1F0dFFKTEJEcExoODNPckZGNE5ZMkp2bFp5UlVSa3pYa21jMzRVdUdjaHVRVE9Qc3VUMklUSUpvNkFZMFFVMk9TWnczVVp5RF9wV1RMRmhCNm5pbkRtQl9xWUNuS1RxTEZpMkhwQnlIdW4zbi0tcnBMNkI0VVpVQ2tvZHNfNVR2cmVORWJSelBEMERKaHFWRUEzRkUySnB0NXRrcmVSM013UGhnNmVIS1pBMEFibFBkRmI3MEV6NzhyQUZhVHhRZElZT0prbmVBZGltY3FPQV9EUDZFelZ2RV9od9IBmAJBVV95cUxNaXlWTHh6bTQ0MHI3ZTJfQUZJVm1RMU9HYmNrR2ZmUGxnUjdyNEZneXVQT1BsajBMOGM2ZEE0eWJYbTJuOFJXbmg5QS04LUhpWU9NREZ6WlZHU01rSlVSUGRVWGMyb18wQW54aW83RjFxN3JqVDQ4aE1ial9kUGVNZzQ4VzY2VHQxaFhxOWZpc1JRanJEQ056a1FvU3FycGtqV0VjWFVhVWRQVjVMQkhJZF9LTDVDLWN4YkZEcW94V2FiUkwyclFkSDJ0WTV3bTlVelVtNDR3YTE0Y09BTmtXbHl1QkNhb1lNVmxSdXptczVaTEgtUzNXZTVHZnpCZV9ScGNiNHRSdWhJeDBLZVY4VlhLcjEyOVBJ?oc=5",
-          "publishedAt": "2026-12-21T12:23:27.000Z"
-        },
-        {
-          "id": "a20",
           "title": "China pede que EUA parem de ameaçar Cuba em meio a temores sobre possível ataque americano",
           "source": "CNN Brasil",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdWZMUG5MemdqWllobHFzTlB0QkVibC1jamRXeDlicGhGaWluMTlBTUdNT3RIcWNLLU11RS1YZWFzQ2pIS3YxZGRuVmV4ZE1HWC1CM1ptRnZZMDVDdUR6NzhLZFhTVDlCUGlsTmZtaTdNdFpkWG5feF9pS1ZZMFRnUUd3c2c4elJSb1RnT3p1QmhUX01vSHRUVmdGdnl5SnFxWVV5bEgyZ1dYMzFUT1NPYTZrRGo4aUVJam9TaExrS28xX2RHZFVEcWVqOWs1TXM?oc=5",
           "publishedAt": "2026-12-21T11:47:42.000Z"
         },
         {
-          "id": "a21",
+          "id": "a19",
+          "title": "Comércio de petróleo entre EUA e China pode ganhar novos rumos; entenda o plano",
+          "source": "Times Brasil | CNBC",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVBXSlJ1dldFazRRSFVjV2xQUW5URzVLM3lpbWFOV3dSblhRd1A2RURVa1g4aWNRY3V0WFJaR0I5dGdDNGpNMWk0S1V4X1RYYUxQcDZzSGRuOVVLS1JpNnhkQXdkOVYxMHVudTJiZGd1bktZMExMTktrankzVEg5WUZ6dzJOb3MtdmhJV3d0UGJ4cHNudDBOeWpDT1VjTEtWMTAzd09vSTlHcFBuU2N1MDM4cnN4NEFmU2hqMWlHVFl6dy1NOEwxWmNqdTFqSUk?oc=5",
+          "publishedAt": "2026-12-20T17:00:00.000Z"
+        },
+        {
+          "id": "a20",
           "title": "Japão diz que vai se preparar para 'conflito prolongado'; China e Coreia do Norte protestam",
           "source": "G1",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcDVvNjNIZXhaNlpiMEJ3RTFtaXRiQVFxTWsyNjJkZmNlWTU1Vzl6b1pCdml1UExqUlBHWWtQZlBoS2dpRGFoVG1ZV3ZvOGRNNlc2Y3ZPTl80M2QxWFFFOHNrOGQ5MlQtMkR5aHRqbFp3Zlh2NmlBYTQ0RnpHaC0zTUZrcm5Ga0JJaWt4NmllT0c4c0x5ck9ycFh1OXZraG5maVpuLTNZYTNDYmdmanZleFotRXRJNXo3VzY3YzJ6ODTSAc8BQVVfeXFMT1dSMHBXaDAzTjJKMjJtOXItSWZNSl9CbzJMSXVXZnNVTHR2Z0hFR201ZlluM1p6ZEdJQU12OFoxeWxEdVpKTXd6VFByZFA3VlBCVWpHdWMwbkI2OUw0SHVfZUF0eFVBNVpSRjJVVUMzSGNQdHQ1N0VTbFNTeDQ4Zk1yOS1CMUJOUjRiZVNGNi1DVkdsRzZBQ1dYLXdKbFY4SGttY2w0Z3RCM1Q3ek1FS094V24zLXBtT2M3cGEzVUFwZVN4cmNYam0xY2VIdG9N?oc=5",
-          "publishedAt": "2026-12-18T11:16:08.000Z"
+          "publishedAt": "2026-12-18T08:00:00.000Z"
+        },
+        {
+          "id": "a21",
+          "title": "Brasil rejeita declaração do G20 divulgada pelos Estados Unidos",
+          "source": "Agência Brasil",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTFRzUnRzWHZrVkhGUmE0VUZZOG1uSWMwWXlNMnYxX2JZMWtuZXRXOWlxclJSUWtzTjFsZnpOQW0yZGIzQ21KWl9mRkZfWnhldmVtTUhNakpIWW9XeHB3RlZwUlZPNzNuUmVTVEhHUFBKeXNabFI1OUFNQUNmMjFlYzUxajQxR0lRMlYzMTJ6OFF3bURmSy1mRzMzQ3R3bmRnaVlwVzkwaktUemh6cmVndmt6RV8ySFU1eExNQXdxS1pvQzB3VWpyWS1xQWhqR1VtVWppangxcHY2M0h6T3Nr?oc=5",
+          "publishedAt": "2026-12-16T08:00:00.000Z"
         },
         {
           "id": "a22",
-          "title": "Novo governo em Israel rearranja diplomacia com países árabes",
-          "source": "DW.com",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV0RXQ1liQTE0OEV0WkRUeDNfWkdHOFlkRUdXZ2xBb2FqQWxCX1BDN1JaRGxfdzhIcUFBMi10LWRQM2Zta0VWcExjUm5nOWYyWDRkbG9fSEJuTTRUdGpUY3ZsWUQ5YkhBOWIwdnBmMkZNN0k1QVhaaVFFRjBoakR4bW5xaHc4aHBHRU5fVWNwRWZoTERRWGdrMjcyYmtGa3I4MWY4ZVFRTnFWekHSAasBQVVfeXFMTkgxTVRtd2x2eFg3N0hYTUh2dmNsV1E2clVfVTNERVFLUWlPekc0VDJUdzh0TXBBUjVJMGFVeURLXzllQXQ3QmEwM3pacmlBT2J5bjRRS1NMM0Vrd3hMRVIxNXJOa1ZXV0pjdGQtbGFZWUctdk1COGRKWWZHNlBZSHdNR1J0R2gwOGNZMTExNXZ3cHRXcmhUZm1ZbVByQW81OFZUWXNJNGZzZGR3?oc=5",
+          "title": "Cuba anuncia perdão a 700 presos em meio à grande pressão econômica dos Estados Unidos",
+          "source": "G1",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQ3RET3BILXpzU0Z3R3RwZnlZUklTS25kYnNqX2JPUUFOcGZib083bmUtZHlzcFdrVzhKcmVIZzdaN1N6RGhYZUJfWk92SS1MS1hoNURSZXpQakRON3Bmb0NRNC1GM0RRcHFmRFJHcUt2cXl6WHBiWlZubllJQVZDNk9Td2puSHdyNld2M3AzMUpMeWVjby11ZnRmU2FxV3Vvb3Jmb0l6OXpPM2VZekJuaHdDcEI2dWlqWHI4RGtidzZxMUZkMEtmNl9SOTFiQzNTVXZmLXRURGdPVS1qN3NGdnRB0gHwAUFVX3lxTE5TanlmcFpHNEtoRTFSNzBKVEZHU2pwMlhuaE5WMlZ3VDFXc290U2lfSkhid3Y2ZHhmVXRGVFJ5QUpQWDFtSmZjcHVMM2I0aVdwalZWVk1VRWFwUXpGRVZfTmgtTEV4dDlTd2RaNlFMWTBSYllJRllHWXk1c3hTOEhBc2tMQmRUeFBFZXhwWUFGc2xNVlB4WnRGYzJPdTNpZzF5NVZSQkQwM1lmQ3BwcnYzZ0Q5TUZwNUtCZjNRYWtrRUVORHhyR2dJbDdBeTZYenhZZ1Fzb19TNXMyaDVWUDJyME9QTlVYdXJNYlVFNkQ4OA?oc=5",
           "publishedAt": "2026-12-16T08:00:00.000Z"
         },
         {
           "id": "a23",
-          "title": "Brasil rejeita declaração do G20 divulgada pelos Estados Unidos",
-          "source": "Agência Brasil",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTFRzUnRzWHZrVkhGUmE0VUZZOG1uSWMwWXlNMnYxX2JZMWtuZXRXOWlxclJSUWtzTjFsZnpOQW0yZGIzQ21KWl9mRkZfWnhldmVtTUhNakpIWW9XeHB3RlZwUlZPNzNuUmVTVEhHUFBKeXNabFI1OUFNQUNmMjFlYzUxajQxR0lRMlYzMTJ6OFF3bURmSy1mRzMzQ3R3bmRnaVlwVzkwaktUemh6cmVndmt6RV8ySFU1eExNQXdxS1pvQzB3VWpyWS1xQWhqR1VtVWppangxcHY2M0h6T3Nr?oc=5",
-          "publishedAt": "2026-12-15T08:00:00.000Z"
+          "title": "Novo governo em Israel rearranja diplomacia com países árabes",
+          "source": "DW.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV0RXQ1liQTE0OEV0WkRUeDNfWkdHOFlkRUdXZ2xBb2FqQWxCX1BDN1JaRGxfdzhIcUFBMi10LWRQM2Zta0VWcExjUm5nOWYyWDRkbG9fSEJuTTRUdGpUY3ZsWUQ5YkhBOWIwdnBmMkZNN0k1QVhaaVFFRjBoakR4bW5xaHc4aHBHRU5fVWNwRWZoTERRWGdrMjcyYmtGa3I4MWY4ZVFRTnFWekHSAasBQVVfeXFMTkgxTVRtd2x2eFg3N0hYTUh2dmNsV1E2clVfVTNERVFLUWlPekc0VDJUdzh0TXBBUjVJMGFVeURLXzllQXQ3QmEwM3pacmlBT2J5bjRRS1NMM0Vrd3hMRVIxNXJOa1ZXV0pjdGQtbGFZWUctdk1COGRKWWZHNlBZSHdNR1J0R2gwOGNZMTExNXZ3cHRXcmhUZm1ZbVByQW81OFZUWXNJNGZzZGR3?oc=5",
+          "publishedAt": "2026-12-16T08:00:00.000Z"
         },
         {
           "id": "a24",
